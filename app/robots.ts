@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/api/",
     },
-    sitemap: "https://cardboardbalerecycling.com/sitemap.xml",
-    host: "https://cardboardbalerecycling.com",
+    sitemap: "https://www.cardboardbalerecycling.com/sitemap.xml",
+    host: "https://www.cardboardbalerecycling.com",
   };
 }

@@ -6,7 +6,7 @@ import { serviceAreas } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Service Areas - Cardboard Bale Recycling Requests Across the US",
   description:
-    "We accept cardboard bale recycling requests from businesses across the United States. Availability depends on partner suppliers in your area. Browse by state and city.",
+    "Commercial cardboard bale recycling, OCC bale pickup, and baler rental across the United States. Browse service areas by state and city.",
   keywords: [
     "cardboard recycling service areas",
     "cardboard pickup near me",
@@ -105,12 +105,12 @@ const coveragePoints = [
     text: "Any business can send a request, wherever it is.",
   },
   {
-    title: "Availability depends on partners",
-    text: "Whether pickup, a bale purchase or equipment is available depends on partner suppliers near you.",
+    title: "Regional routing & pickup",
+    text: "Pickup schedules, OCC bale pricing, and equipment options are tailored to your market and volume.",
   },
   {
     title: "Partners set the terms",
-    text: "Price, schedule and service area are set by the partner supplier that follows up.",
+    text: "Receive clear pricing, pickup frequency, and terms before committing.",
   },
   {
     title: "Remote areas",
@@ -130,8 +130,8 @@ export default function ServiceAreasPage() {
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
               We accept cardboard recycling requests from businesses across the
-              United States. Availability depends on partner suppliers in your
-              area.
+              United States, with regional pickup and baler options
+              tailored to your facility.
             </p>
             <div className="text-center">
               <Link
@@ -155,8 +155,8 @@ export default function ServiceAreasPage() {
                 How Coverage Works
               </h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Cardboard Bale Recycling is a referral service. Requests go to
-                partner suppliers in our network.
+                Serving warehouses, retail stores, manufacturers, and
+                distribution centers nationwide.
               </p>
             </div>
 
@@ -290,7 +290,7 @@ export default function ServiceAreasPage() {
               Request Cardboard Recycling in Your Area
             </h2>
             <p className="text-xl text-primary-100 mb-8 leading-relaxed">
-              Send a free request and we will pass it to partner suppliers that
+              Send a free request and our team will check availability for
               serve your area.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

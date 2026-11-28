@@ -23,11 +23,11 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Cardboard Bale Recycling | Pickup and Bale Sales Quotes",
+    default: "Cardboard Bale Recycling | Commercial Pickup & Bale Sales",
     template: "%s | Cardboard Bale Recycling",
   },
   description:
-    "Request cardboard bale pickup, sell your cardboard bales or ask about baler rental. Cardboard Bale Recycling is a referral service: partner suppliers in our network prepare the quotes.",
+    "Commercial cardboard bale pickup, OCC bale buyback, loose cardboard recycling, and baler rental nationwide. Request a free quote for your facility.",
   keywords: [
     "cardboard bale recycling",
     "cardboard waste pickup",
@@ -51,24 +51,24 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://cardboardbalerecycling.com"),
+  metadataBase: new URL("https://www.cardboardbalerecycling.com"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://cardboardbalerecycling.com",
-    title: "Cardboard Bale Recycling | Pickup and Bale Sales Quotes",
+    url: "https://www.cardboardbalerecycling.com",
+    title: "Cardboard Bale Recycling | Commercial Pickup & Bale Sales",
     description:
-      "Request cardboard bale pickup, sell your cardboard bales or ask about baler rental. Cardboard Bale Recycling is a referral service: partner suppliers in our network prepare the quotes.",
+      "Commercial cardboard bale pickup, OCC bale buyback, loose cardboard recycling, and baler rental nationwide. Request a free quote for your facility.",
     siteName: "Cardboard Bale Recycling",
   },
   twitter: {
     card: "summary",
-    title: "Cardboard Bale Recycling | Pickup and Bale Sales Quotes",
+    title: "Cardboard Bale Recycling | Commercial Pickup & Bale Sales",
     description:
-      "Request cardboard bale pickup, sell your cardboard bales or ask about baler rental. Cardboard Bale Recycling is a referral service: partner suppliers in our network prepare the quotes.",
+      "Commercial cardboard bale pickup, OCC bale buyback, loose cardboard recycling, and baler rental nationwide. Request a free quote for your facility.",
   },
   robots: {
     index: true,

@@ -44,7 +44,7 @@ export async function generateMetadata({
 
   return {
     title: `${stateName} Cardboard Bale Recycling - Pickup and Bale Sales Quotes`,
-    description: `Request cardboard bale pickup, bale sales or baler rental in ${stateName}. Requests go to partner suppliers in our network; availability depends on partners near you.`,
+    description: `Commercial cardboard bale pickup, OCC bale buyback, loose cardboard recycling, and baler rental in ${stateName}. Request a free quote.`,
     keywords: [
       `${stateName} cardboard recycling`,
       `cardboard bale pickup ${stateName}`,
@@ -74,19 +74,19 @@ export default async function StatePage({ params }: StatePageProps) {
     },
     {
       title: "Pricing by Quote",
-      text: "Partner buyers quote based on grade, volume and the current market.",
+      text: "Competitive quotes based on OCC grade, bale weight, volume, and market rates.",
       icon: DollarSign,
       color: "bg-green-100 text-green-600",
     },
     {
-      title: "Partner Network",
-      text: `Requests go to partner suppliers that serve ${stateName}.`,
+      title: "Regional Routing",
+      text: `Scheduled and on-call commercial pickup across ${stateName}.`,
       icon: Handshake,
       color: "bg-purple-100 text-purple-600",
     },
     {
       title: "Baler Rental",
-      text: "Ask about renting or leasing a baler through a partner supplier.",
+      text: "Vertical and horizontal baler rental options sized to your volume.",
       icon: Wrench,
       color: "bg-orange-100 text-orange-600",
     },
@@ -97,9 +97,9 @@ export default async function StatePage({ params }: StatePageProps) {
       <OrganizationJsonLd state={stateName} />
       <BreadcrumbJsonLd
         items={[
-          { name: "Home", url: "https://cardboardbalerecycling.com" },
-          { name: "Service Areas", url: "https://cardboardbalerecycling.com/service-areas" },
-          { name: stateName, url: `https://cardboardbalerecycling.com/${state}` },
+          { name: "Home", url: "https://www.cardboardbalerecycling.com" },
+          { name: "Service Areas", url: "https://www.cardboardbalerecycling.com/service-areas" },
+          { name: stateName, url: `https://www.cardboardbalerecycling.com/${state}` },
         ]}
       />
       <div className="min-h-screen bg-white">
@@ -118,8 +118,8 @@ export default async function StatePage({ params }: StatePageProps) {
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 Request cardboard bale pickup, sell your bales or ask about
-                baler rental in {stateName}. We pass your request to partner
-                suppliers in our network.
+                baler rental for commercial and industrial facilities across
+                {stateName}.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/quote" className="btn-primary text-lg py-4 px-8">
@@ -142,15 +142,15 @@ export default async function StatePage({ params }: StatePageProps) {
                   <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                     Stores, warehouses, plants and distribution centers in{" "}
                     {stateName} can send one free request. Availability depends
-                    on partner suppliers near you.
+                    on volume and regional routing in your area.
                   </p>
 
                   <div className="space-y-4">
                     {[
                       "Free, no-obligation quote request",
                       "Baled or loose cardboard",
-                      "Pickup schedule set with the partner",
-                      "Pricing by quote from partner buyers",
+                      "Flexible scheduled or on-call pickup",
+                      "Competitive OCC bale pricing by quote",
                     ].map((item) => (
                       <div key={item} className="flex items-center gap-3">
                         <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0" />
@@ -167,7 +167,7 @@ export default async function StatePage({ params }: StatePageProps) {
                   <p className="text-gray-600 mb-6">
                     Cardboard prices change with the market and depend on grade,
                     bale condition, volume and distance to the nearest mill or
-                    processor. A partner supplier quotes after reviewing your
+                    processor. We prepare a custom quote after reviewing your
                     request.
                   </p>
                   <Link href="/pricing" className="btn-outline">
@@ -231,7 +231,7 @@ export default async function StatePage({ params }: StatePageProps) {
                   What You Can Request in {stateName}
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  All services are provided by partner suppliers in our network.
+                  Flexible commercial cardboard recycling programs tailored to your site.
                 </p>
               </div>
 
@@ -262,7 +262,7 @@ export default async function StatePage({ params }: StatePageProps) {
                 Ready to Start Recycling in {stateName}?
               </h2>
               <p className="text-xl text-primary-100 mb-8 leading-relaxed">
-                Send a free request and a partner supplier will follow up.
+                Send a free request for cardboard bale pickup or OCC pricing.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link

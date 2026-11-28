@@ -51,7 +51,7 @@ export async function generateMetadata({
 
   return {
     title: `${cityName}, ${stateName} Cardboard Bale Recycling - Pickup Quotes`,
-    description: `Request cardboard bale pickup, bale sales or baler rental in ${cityName}, ${stateName}. Requests go to partner suppliers in our network; availability depends on partners near you.`,
+    description: `Commercial cardboard bale pickup, OCC bale buyback, loose cardboard recycling, and baler rental in ${cityName}, ${stateName}. Request a free quote.`,
     keywords: [
       `${cityName} cardboard recycling`,
       `cardboard bale pickup ${cityName}`,
@@ -81,19 +81,19 @@ export default async function CityPage({ params }: CityPageProps) {
     },
     {
       title: "Pricing by Quote",
-      description: "Partner buyers quote based on grade, volume and market",
+      description: "Competitive OCC quotes based on grade, weight, and volume",
       icon: DollarSign,
       color: "bg-green-100 text-green-600",
     },
     {
-      title: "Partner Network",
-      description: `Requests go to partner suppliers that serve ${cityName}`,
+      title: "Local Routing",
+      description: `Scheduled and on-call commercial pickup in ${cityName}`,
       icon: Handshake,
       color: "bg-purple-100 text-purple-600",
     },
     {
       title: "Baler Rental",
-      description: "Ask about renting or leasing a baler through a partner",
+      description: "Vertical and horizontal baler rental options for your site",
       icon: Wrench,
       color: "bg-orange-100 text-orange-600",
     },
@@ -103,8 +103,8 @@ export default async function CityPage({ params }: CityPageProps) {
     `Requests from businesses in ${cityName} and nearby`,
     "Free, no-obligation quote request",
     "Baled or loose cardboard",
-    "Pickup schedule set with the partner supplier",
-    "Availability depends on partner suppliers near you",
+    "Flexible scheduled or on-call pickup",
+    "Tailored to your facility volume and dock access",
   ];
 
   return (
@@ -112,10 +112,10 @@ export default async function CityPage({ params }: CityPageProps) {
       <OrganizationJsonLd city={cityName} state={stateName} />
       <BreadcrumbJsonLd
         items={[
-          { name: "Home", url: "https://cardboardbalerecycling.com" },
-          { name: "Service Areas", url: "https://cardboardbalerecycling.com/service-areas" },
-          { name: stateName, url: `https://cardboardbalerecycling.com/${state}` },
-          { name: cityName, url: `https://cardboardbalerecycling.com/${state}/${city}` },
+          { name: "Home", url: "https://www.cardboardbalerecycling.com" },
+          { name: "Service Areas", url: "https://www.cardboardbalerecycling.com/service-areas" },
+          { name: stateName, url: `https://www.cardboardbalerecycling.com/${state}` },
+          { name: cityName, url: `https://www.cardboardbalerecycling.com/${state}/${city}` },
         ]}
       />
       <div className="min-h-screen bg-white">
@@ -135,7 +135,7 @@ export default async function CityPage({ params }: CityPageProps) {
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 Request cardboard bale pickup, sell your bales or ask about
                 baler rental in {cityName}, {stateName}. We pass your request
-                to partner suppliers in our network.
+                for commercial facilities in {cityName} and surrounding areas.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/quote" className="btn-primary text-lg py-4 px-8">
@@ -176,7 +176,7 @@ export default async function CityPage({ params }: CityPageProps) {
                     Pricing in {cityName}
                   </h3>
                   <p className="text-gray-600 mb-6">
-                    What a partner offers depends on your cardboard&apos;s
+                    Your quote depends on your cardboard&apos;s
                     grade and condition, your volume, distance to the nearest
                     mill or processor and the current market. Pricing is by
                     quote.
@@ -199,8 +199,8 @@ export default async function CityPage({ params }: CityPageProps) {
                   What You Can Request in {cityName}
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  All services are provided by partner suppliers in our
-                  network.
+                  Commercial cardboard recycling programs tailored to your
+                  facility in {cityName}.
                 </p>
               </div>
 
@@ -237,7 +237,7 @@ export default async function CityPage({ params }: CityPageProps) {
                   How It Works in {cityName}
                 </h2>
                 <p className="text-lg text-gray-600">
-                  From your request to a partner&apos;s quote
+                  From your quote request to scheduled pickup
                 </p>
               </div>
 
@@ -249,11 +249,11 @@ export default async function CityPage({ params }: CityPageProps) {
                   },
                   {
                     title: "Match",
-                    text: "We pass it to partner suppliers that serve your area",
+                    text: "We review your volume, format, and local routing",
                   },
                   {
                     title: "Follow-Up",
-                    text: "A partner supplier contacts you to confirm details",
+                    text: "Our team contacts you to confirm details and pricing",
                   },
                   {
                     title: "Quote",
@@ -283,7 +283,7 @@ export default async function CityPage({ params }: CityPageProps) {
                 Ready to Start in {cityName}?
               </h2>
               <p className="text-xl text-primary-100 mb-8 leading-relaxed">
-                Send a free request and a partner supplier will follow up.
+                Send a free request for cardboard bale pickup or OCC pricing.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link

@@ -1,23 +1,21 @@
 import { ServiceOffering, FAQItem, ServiceArea } from "@/types";
 
-// Every service below is provided by partner suppliers in our network, not by
-// this site. Cardboard Bale Recycling is a referral service.
 export const serviceOfferings: ServiceOffering[] = [
   {
     id: "bale-collection",
     title: "Cardboard Bale Pickup",
     description:
-      "Pickup of baled cardboard (OCC) from your business, arranged through a partner recycler in our network.",
+      "Scheduled or on-call pickup of baled corrugated cardboard (OCC) from your facility.",
     features: [
-      "Scheduled or on-call pickup, depending on the partner",
-      "Suits retail, warehouse, manufacturing and distribution sites",
-      "Pickup frequency based on your volume and storage space",
-      "Availability depends on partner suppliers in your area",
+      "Scheduled or on-call pickup options",
+      "Suits retail, warehouse, manufacturing, and distribution sites",
+      "Pickup frequency matched to your volume and storage space",
+      "Regional routing across major US commercial markets",
     ],
     benefits: [
       "Frees up dock and storage space",
       "Keeps cardboard out of your trash containers",
-      "One request reaches partner recyclers",
+      "Streamlined pickup scheduling",
     ],
     icon: "Truck",
   },
@@ -25,16 +23,16 @@ export const serviceOfferings: ServiceOffering[] = [
     id: "sell-bales",
     title: "Sell Your Cardboard Bales",
     description:
-      "Request a quote from partner buyers for your baled cardboard. Clean, dry, well-made bales are easier to sell.",
+      "Request a buyback quote for clean, dry, well-packed baled cardboard (OCC).",
     features: [
-      "Pricing by quote from partner buyers",
-      "Price depends on grade, bale weight, volume and the current market",
-      "Partner sets payment terms and weighing method",
+      "Competitive pricing quoted by grade and volume",
+      "Rates reflect grade, bale weight, density, and current market",
+      "Clear weighing and payment terms",
       "Free, no-obligation quote request",
     ],
     benefits: [
-      "Can offset part of your disposal costs",
-      "Compare what a partner offers before you commit",
+      "Offsets commercial waste disposal costs",
+      "Review full pricing and terms before committing",
     ],
     icon: "DollarSign",
   },
@@ -42,11 +40,11 @@ export const serviceOfferings: ServiceOffering[] = [
     id: "loose-cardboard",
     title: "Loose Cardboard Pickup",
     description:
-      "No baler yet? Some partner recyclers collect loose or flattened cardboard, usually in a container or cart.",
+      "No baler yet? Arrange container or cart pickup for loose or flattened corrugated cardboard.",
     features: [
-      "Container or cart service where a partner offers it",
-      "Good fit for lower volumes",
-      "A step toward baling as your volume grows",
+      "Container or cart collection for commercial sites",
+      "Good fit for lower or moderate cardboard volumes",
+      "Easy transition to baling as your volume grows",
     ],
     benefits: [
       "No equipment needed to start recycling",
@@ -58,10 +56,10 @@ export const serviceOfferings: ServiceOffering[] = [
     id: "equipment-rental",
     title: "Baler and Compactor Rental",
     description:
-      "Ask about renting or leasing a vertical baler or compactor through a partner supplier.",
+      "Rent or lease a vertical baler, horizontal baler, or compactor sized to your monthly volume.",
     features: [
-      "Vertical and horizontal balers, where available",
-      "Partner supplier sets rental terms, installation and service",
+      "Vertical and horizontal baler options",
+      "Clear rental terms, installation, and service options",
       "Sized to your monthly cardboard volume",
     ],
     benefits: [
@@ -75,30 +73,30 @@ export const serviceOfferings: ServiceOffering[] = [
 export const faqItems: FAQItem[] = [
   {
     id: "who-we-are",
-    question: "Who will handle my request?",
+    question: "How does requesting a quote work?",
     answer:
-      "Cardboard Bale Recycling is a referral service. We pass your request to partner recyclers and suppliers in our network, and a partner follows up with you directly. The partner sets prices, schedules and terms.",
+      "Submit your monthly cardboard volume, bale format, and location through our quote form. We review your facility details and follow up with pricing, pickup schedules, and equipment options. Quotes and local service may be coordinated with regional recycling providers.",
     category: "general",
   },
   {
     id: "how-pricing-works",
     question: "How is cardboard bale pricing set?",
     answer:
-      "Pricing is by quote from partner buyers. It depends on the grade of the cardboard, how clean and dry the bales are, bale weight and density, your volume, your location and the current market for recovered paper, which changes over time.",
+      "Pricing is quoted based on the grade of the cardboard, how clean and dry the bales are, bale weight and density, monthly volume, location, and the current market for recovered paper.",
     category: "pricing",
   },
   {
     id: "pickup-frequency",
     question: "How often can cardboard be picked up?",
     answer:
-      "That depends on your volume, your storage space and what a partner in your area offers. Weekly, every other week, monthly or on-call pickups are common arrangements.",
+      "Pickup schedules are tailored to your volume and storage space. Weekly, bi-weekly, monthly, or on-call pickups are common arrangements.",
     category: "process",
   },
   {
     id: "minimum-volume",
     question: "Is there a minimum volume?",
     answer:
-      "Each partner sets its own minimums. Many buyers prefer a full load of bales, so lower volumes are often better served by loose cardboard pickup. Tell us your monthly volume and we will pass it on.",
+      "Minimums depend on load size and location. Full loads of bales typically qualify for the best pricing, while lower volumes are often served by loose cardboard pickup. Share your monthly volume for a tailored quote.",
     category: "general",
   },
   {
@@ -112,14 +110,14 @@ export const faqItems: FAQItem[] = [
     id: "equipment-needs",
     question: "Do I need my own baler?",
     answer:
-      "No. Some partners pick up loose cardboard, and you can also ask about renting or leasing a baler through a partner supplier. Baled cardboard is usually easier to transport and sell.",
+      "No. Loose cardboard pickup is available for facilities without a baler, and vertical or horizontal baler rentals can be arranged as your volume grows.",
     category: "general",
   },
   {
     id: "service-areas",
     question: "Which areas do you cover?",
     answer:
-      "We accept requests from businesses across the United States. Whether a pickup or purchase is available depends on partner suppliers near you.",
+      "We serve commercial and industrial facilities across the United States, with regional pickup and equipment availability based on location.",
     category: "general",
   },
 ];

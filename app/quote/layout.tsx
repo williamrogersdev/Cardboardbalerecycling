@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Get a Quote - Cardboard Bale Pickup and Bale Sales",
   description:
-    "Send a free, no-obligation request for cardboard bale pickup, a bale purchase quote or baler rental. Partner suppliers in our network follow up with quotes.",
+    "Request a free, no-obligation quote for commercial cardboard bale pickup, OCC bale sales, loose cardboard collection, or baler rental.",
   alternates: { canonical: "/quote" },
 };
 

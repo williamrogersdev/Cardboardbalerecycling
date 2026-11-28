@@ -7,7 +7,7 @@ import { ContactForm } from "@/components/ui/contact-form";
 export const metadata: Metadata = {
   title: "Cardboard Bale Pricing - How Quotes Are Set",
   description:
-    "How cardboard bale pricing works: grade, cleanliness, bale weight, volume, location and the market for recovered paper. Pricing is by quote from partner buyers.",
+    "How commercial cardboard bale pricing works: OCC grade, cleanliness, bale weight, volume, location, and recovered paper market rates.",
   keywords: [
     "cardboard bale pricing",
     "OCC bale price",
@@ -46,7 +46,7 @@ const factors = [
   {
     title: "Location",
     description:
-      "Distance to the nearest mill or processor affects freight costs, so what a partner offers varies by area.",
+      "Distance to the nearest mill or processor affects freight costs, so bale pricing varies by region.",
     icon: MapPin,
   },
   {
@@ -64,7 +64,7 @@ export default function PricingPage() {
       <HeroSection
         subtitle="💬 Pricing by Quote"
         title="How Cardboard Bale Pricing Works"
-        description="We don't publish prices. Partner buyers in our network quote a price for your cardboard based on its grade, condition, volume, location and the current market."
+        description="Cardboard bale pricing is quoted based on OCC grade, cleanliness, bale weight, monthly volume, location, and current recovered paper market rates."
         primaryCta={{
           text: "Get a Quote",
           href: "/quote",
@@ -83,7 +83,7 @@ export default function PricingPage() {
               What Affects the Price
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              These are the things a partner buyer usually looks at when
+              These are the key factors that determine
               preparing a quote.
             </p>
           </div>
@@ -122,16 +122,16 @@ export default function PricingPage() {
                   </h2>
                   <ul className="space-y-2 text-blue-800 text-sm list-disc pl-5">
                     <li>
-                      Cardboard Bale Recycling is a referral service and does
+                      We quote pricing individually for each facility and do
                       not buy cardboard itself.
                     </li>
                     <li>
-                      A partner supplier prepares the quote and sets the
+                      Your quote outlines per-ton rates, freight, and
                       price, how bales are weighed, payment terms and the
                       pickup schedule.
                     </li>
                     <li>
-                      Depending on your volume and location, a partner may
+                      Depending on your volume and location, we may
                       offer to buy your bales, collect them at no charge or
                       charge for pickup.
                     </li>
@@ -157,7 +157,7 @@ export default function PricingPage() {
               </h2>
               <p className="text-xl text-primary-100 mb-8">
                 Tell us where you are, your monthly volume and how your
-                cardboard is stored. A partner supplier follows up with a quote.
+                cardboard is stored for a fast, accurate quote.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -174,7 +174,7 @@ export default function PricingPage() {
             <div className="bg-white/10 backdrop-blur rounded-lg p-6">
               <ContactForm
                 title="Request Pricing"
-                description="Tell us your location and volume and a partner supplier will follow up."
+                description="Tell us your location and monthly volume for a tailored OCC bale quote."
                 className="bg-transparent border border-white/20"
               />
             </div>

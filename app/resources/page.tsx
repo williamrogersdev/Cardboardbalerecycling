@@ -205,8 +205,8 @@ export default function ResourcesPage() {
                 Balers and Compactors
               </h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                The right equipment depends on your volume and space. Partner
-                suppliers can advise on rental or lease options.
+                The right equipment depends on your volume and dock space. We
+                can advise on vertical or horizontal baler rental options.
               </p>
             </div>
 
@@ -272,8 +272,8 @@ export default function ResourcesPage() {
                 Ready for a Quote?
               </h2>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Send a free, no-obligation request and a partner supplier in
-                our network will follow up.
+                Send a free, no-obligation request for cardboard bale pickup,
+                OCC pricing, or baler rental.
               </p>
               <Link
                 href="/quote"

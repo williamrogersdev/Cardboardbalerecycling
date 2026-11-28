@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { serviceAreas } from "@/lib/data";
 import { placeSlug } from "@/lib/utils";
 
-const baseUrl = "https://cardboardbalerecycling.com";
+const baseUrl = "https://www.cardboardbalerecycling.com";
 
 const staticPaths: {
   path: string;

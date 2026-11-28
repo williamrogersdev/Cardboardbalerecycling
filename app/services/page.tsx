@@ -10,7 +10,7 @@ import { ServiceJsonLd } from "@/components/seo/json-ld";
 export const metadata: Metadata = {
   title: "Cardboard Recycling Services - Bale Pickup, Bale Sales & Baler Rental",
   description:
-    "Request cardboard bale pickup, sell baled cardboard, arrange loose cardboard pickup or ask about baler rental. Partner suppliers in our network prepare the quotes.",
+    "Commercial cardboard bale pickup, OCC bale buyback, loose cardboard collection, and baler rental for warehouses, retail stores, and distribution centers.",
   keywords: [
     "cardboard bale collection",
     "sell cardboard bales",
@@ -38,7 +38,7 @@ const industries = [
     points: [
       "Larger volumes from packaging and shipping",
       "Horizontal balers for high volumes",
-      "Bales sold to partner buyers by quote",
+      "Competitive OCC bale pricing by quote",
     ],
     note: "For plants that generate cardboard from inbound materials and outbound packaging.",
   },
@@ -59,9 +59,9 @@ export default function ServicesPage() {
       <ServiceJsonLd />
       {/* Hero Section */}
       <HeroSection
-        subtitle="🚛 Through Partner Suppliers"
+        subtitle="🚛 Commercial Cardboard Recycling"
         title="Cardboard Recycling Services"
-        description="Pickup for baled or loose cardboard, quotes for selling your bales and baler rental, all available through partner recyclers and suppliers in our network."
+        description="Scheduled bale pickup, OCC bale sales, loose cardboard collection, and baler rental tailored to your facility volume."
         primaryCta={{
           text: "Get Service Quote",
           href: "/quote",
@@ -77,12 +77,11 @@ export default function ServicesPage() {
         <div className="container-max">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              What You Can Request
+              Commercial Cardboard Recycling Programs
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Cardboard Bale Recycling is a referral service. Each service below
-              is provided by a partner supplier in our network, which sets its
-              own prices, schedules and terms.
+              Flexible pickup, OCC bale sales, and baler rental programs
+              tailored to warehouses, retail stores, and distribution centers.
             </p>
           </div>
 
@@ -109,7 +108,7 @@ export default function ServicesPage() {
               How a Request Works
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              From your request to a partner&apos;s quote.
+              From your initial request to scheduled facility pickup.
             </p>
           </div>
 
@@ -121,11 +120,11 @@ export default function ServicesPage() {
               },
               {
                 title: "Match",
-                text: "We pass your request to partner suppliers that serve your area.",
+                text: "We review your volume, bale format, and regional routing.",
               },
               {
                 title: "Quote",
-                text: "A partner supplier follows up to confirm details and prepare a quote.",
+                text: "Our team follows up to confirm details and prepare a quote.",
               },
               {
                 title: "Decide",
@@ -189,8 +188,8 @@ export default function ServicesPage() {
                 Start Your Recycling Program
               </h2>
               <p className="text-xl text-gray-600 mb-8">
-                Send a free, no-obligation request. A partner supplier in our
-                network follows up to discuss pickup, pricing and equipment.
+                Send a free, no-obligation request to discuss pickup
+                schedules, OCC bale pricing, and baler options.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -207,7 +206,7 @@ export default function ServicesPage() {
             <div>
               <ContactForm
                 title="Request Service Information"
-                description="Tell us about your business and a partner supplier will follow up."
+                description="Tell us about your cardboard volume and location for a tailored quote."
               />
             </div>
           </div>

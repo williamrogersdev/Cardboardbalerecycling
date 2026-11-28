@@ -39,14 +39,14 @@ export function Footer() {
                     Cardboard Bale Recycling
                   </div>
                   <div className="text-sm text-gray-300">
-                    Cardboard recycling requests
+                    Commercial OCC &amp; Bale Recycling
                   </div>
                 </div>
               </Link>
 
               <p className="text-gray-300 mb-6 max-w-md">
-                Request cardboard bale pickup, bale sales and baler rental.
-                Requests go to partner recyclers and suppliers in our network.
+                Commercial cardboard bale pickup, OCC bale sales, loose
+                cardboard recycling, and baler rental for businesses nationwide.
               </p>
 
               <div className="space-y-3">
@@ -56,14 +56,13 @@ export function Footer() {
                     href="/quote"
                     className="hover:text-white transition-colors"
                   >
-                    Contact us through the quote form
+                    Request a quote online
                   </Link>
                 </div>
                 <div className="flex items-center gap-2 text-gray-300">
                   <MapPin className="w-4 h-4 text-primary-400" />
                   <span>
-                    Requests from across the US; availability depends on
-                    partner suppliers
+                    Serving commercial and industrial facilities across the US
                   </span>
                 </div>
               </div>
@@ -120,8 +119,8 @@ export function Footer() {
                   rights reserved.
                 </div>
                 <div className="mt-1">
-                  Cardboard Bale Recycling is a referral service. Quotes are
-                  fulfilled by partner suppliers in our network.
+                  Quotes and local service may be coordinated with regional
+                  recycling providers.
                 </div>
               </div>
 
