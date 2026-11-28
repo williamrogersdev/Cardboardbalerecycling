@@ -85,7 +85,7 @@ export function ContactForm({
 
     if (result.kind === "ok") {
       setIsSuccess(true);
-      setMessage("Thank you for your request. We will pass it to partner suppliers in our network, and a partner will follow up with you.");
+      setMessage("Thank you for your request. Our team will review your cardboard volume and follow up with a quote.");
       submissionId.current = newSubmissionId();
       reset();
     } else {

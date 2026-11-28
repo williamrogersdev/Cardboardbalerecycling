@@ -1,9 +1,9 @@
 import { faqItems } from "@/lib/data";
 
-const SITE_URL = "https://cardboardbalerecycling.com";
+const SITE_URL = "https://www.cardboardbalerecycling.com";
 const SITE_NAME = "Cardboard Bale Recycling";
 const DESCRIPTION =
-  "Cardboard Bale Recycling is a referral service. Businesses request cardboard bale pickup, bale sales and baler rental, and partner suppliers in our network prepare the quotes.";
+  "Commercial cardboard bale pickup, OCC bale buyback, loose cardboard recycling, and baler rental for warehouses, retail stores, and distribution centers across the United States.";
 
 function JsonLdScript({ schema }: { schema: Record<string, unknown> }) {
   return (
@@ -56,10 +56,10 @@ export function ServiceJsonLd() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Cardboard bale recycling requests",
+    name: "Commercial Cardboard Bale Recycling",
     serviceType: "Cardboard Recycling",
     description:
-      "Requests for cardboard bale pickup, bale sales, loose cardboard pickup and baler rental, fulfilled by partner suppliers in our network. Pricing is by quote.",
+      "Commercial cardboard bale pickup, OCC bale sales, loose cardboard collection, and baler rental for businesses nationwide.",
     provider: {
       "@type": "Organization",
       name: SITE_NAME,
@@ -136,36 +136,36 @@ export function HowToJsonLd() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to request cardboard bale recycling",
+    name: "How commercial cardboard bale recycling works",
     description:
-      "How a cardboard recycling request moves from our form to a partner supplier's quote.",
+      "How to request cardboard bale pickup, OCC bale pricing, or baler rental for your facility.",
     step: [
       {
         "@type": "HowToStep",
         position: 1,
-        name: "Send a request",
-        text: "Fill in the free, no-obligation quote request with your volume, location and what you need.",
+        name: "Share your cardboard volume",
+        text: "Fill in the free, no-obligation quote request with your volume, bale format, and location.",
         url: `${SITE_URL}/quote`,
       },
       {
         "@type": "HowToStep",
         position: 2,
-        name: "We pass it to partners",
-        text: "Your request goes to partner recyclers and suppliers in our network that serve your area.",
+        name: "Review service options",
+        text: "We review your facility volume, dock access, and regional routing options.",
         url: `${SITE_URL}/how-it-works`,
       },
       {
         "@type": "HowToStep",
         position: 3,
-        name: "A partner follows up",
-        text: "A partner supplier contacts you to confirm details and prepare a quote.",
+        name: "Receive your quote",
+        text: "Get clear pricing, rebate terms where applicable, and a proposed pickup schedule.",
         url: `${SITE_URL}/how-it-works`,
       },
       {
         "@type": "HowToStep",
         position: 4,
-        name: "You decide",
-        text: "Review the partner's price, schedule and terms, and decide whether to go ahead.",
+        name: "Schedule pickup",
+        text: "Approve the schedule and start recurring or on-call cardboard bale pickup.",
         url: `${SITE_URL}/pricing`,
       },
     ],

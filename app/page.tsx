@@ -11,9 +11,9 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <HeroSection
-        subtitle="♻️ Cardboard Recycling Requests"
+        subtitle="♻️ Commercial Cardboard Recycling"
         title="Turn Your Cardboard Bales Into a Recycling Program"
-        description="Request cardboard bale pickup, sell your baled cardboard or ask about baler rental. We pass your request to partner recyclers and suppliers in our network, and a partner follows up with a quote."
+        description="Schedule cardboard bale pickup, sell clean OCC bales, arrange loose cardboard collection, or rent a baler for your facility. Request a free quote nationwide."
         primaryCta={{
           text: "Get Free Quote",
           href: "/quote",
@@ -46,8 +46,8 @@ export default function HomePage() {
                 Offset Disposal Costs
               </h3>
               <p className="text-gray-600">
-                Clean, dry bales can have resale value. Partner buyers quote a
-                price based on grade, volume and the current market.
+                Clean, dry OCC bales carry real market value. Pricing is quoted
+                based on grade, bale weight, volume, and current market rates.
               </p>
             </div>
 
@@ -70,11 +70,11 @@ export default function HomePage() {
                 <Handshake className="w-8 h-8 text-green-600" />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">
-                One Request, Partner Quotes
+                Fast, Tailored Quotes
               </h3>
               <p className="text-gray-600">
-                Send one free, no-obligation request. A partner supplier that
-                serves your area follows up with pricing and scheduling.
+                Submit one free, no-obligation request for clear pricing,
+                pickup scheduling, and equipment options for your site.
               </p>
             </div>
           </div>
@@ -93,11 +93,11 @@ export default function HomePage() {
         <div className="container-max">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              What You Can Request
+              Commercial Cardboard Recycling Services
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Pickup, bale sales and equipment, all available through partner
-              suppliers in our network.
+              Bale pickup, OCC bale sales, loose cardboard collection, and baler
+              rental tailored to your facility volume.
             </p>
           </div>
 
@@ -125,7 +125,7 @@ export default function HomePage() {
       <FAQSection
         faqs={faqItems}
         className="bg-white"
-        description="How requests, partner suppliers and pricing work."
+        description="Common questions about cardboard bale pickup, pricing, and equipment."
       />
 
       {/* CTA Section */}
@@ -137,9 +137,8 @@ export default function HomePage() {
                 Ready to Start Recycling?
               </h2>
               <p className="text-xl text-gray-600 mb-8">
-                Tell us about your cardboard and where you are. We pass your
-                request to partner suppliers in our network, and a partner
-                follows up with a quote.
+                Tell us about your cardboard volume and location for a free
+                quote on bale pickup, OCC sales, or baler rental.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -161,7 +160,7 @@ export default function HomePage() {
                 <div className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-primary-500 rounded-full"></div>
                   <span className="text-gray-700">
-                    Pickup schedules set with the partner
+                    Flexible scheduled or on-call pickup
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
@@ -180,7 +179,7 @@ export default function HomePage() {
             <div>
               <ContactForm
                 title="Get Your Free Quote"
-                description="Tell us about your cardboard and a partner supplier will follow up."
+                description="Tell us about your cardboard volume and location for a free quote."
               />
             </div>
           </div>

@@ -1,7 +1,7 @@
 {
   "name": "Cardboard Bale Recycling",
   "short_name": "CBR",
-  "description": "Requests for cardboard bale pickup, bale sales and baler rental, passed to partner suppliers in our network.",
+  "description": "Commercial cardboard bale pickup, OCC bale sales, loose cardboard recycling, and baler rental nationwide.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

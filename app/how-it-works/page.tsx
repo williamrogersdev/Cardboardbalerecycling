@@ -17,7 +17,7 @@ import { HowToJsonLd } from "@/components/seo/json-ld";
 export const metadata: Metadata = {
   title: "How It Works - Cardboard Bale Recycling Requests",
   description:
-    "How a cardboard recycling request works: you send one free request, we pass it to partner suppliers in our network, and a partner follows up with a quote.",
+    "How commercial cardboard bale recycling works: share your volume, review pickup and OCC pricing options, and schedule recurring or on-call service.",
   keywords: [
     "how cardboard recycling works",
     "cardboard bale process",
@@ -44,21 +44,21 @@ const processSteps = [
   },
   {
     id: 2,
-    title: "We Pass It to Partners",
+    title: "We Review Your Facility",
     description:
-      "Cardboard Bale Recycling is a referral service. We send your request to partner recyclers and suppliers in our network that serve your area.",
+      "We evaluate your monthly volume, bale format, dock access, and regional routing options. Quotes and local service may be coordinated with regional recycling providers.",
     icon: Share2,
     details: [
       "Matched by location and service",
-      "Your details go only to partners preparing a quote",
-      "Availability depends on partners near you",
+      "Matched to your bale weight and pickup frequency",
+      "Options for baled or loose cardboard",
     ],
   },
   {
     id: 3,
-    title: "A Partner Follows Up",
+    title: "Receive Your Quote",
     description:
-      "A partner supplier contacts you to confirm details such as bale size, grade, access for trucks and how often you need pickup.",
+      "Our team follows up to confirm bale size, OCC grade, truck access, and preferred pickup frequency.",
     icon: MessageSquare,
     details: [
       "Questions about your material and site",
@@ -74,7 +74,7 @@ const processSteps = [
     icon: DollarSign,
     details: [
       "Pricing by quote",
-      "Terms set by the partner supplier",
+      "Clear pricing and pickup terms",
       "You decide whether to proceed",
     ],
   },
@@ -96,7 +96,7 @@ const tips = [
   {
     title: "Know Your Volume",
     description:
-      "An estimate of your monthly volume helps a partner suggest the right pickup schedule and equipment.",
+      "An estimate of your monthly volume helps us recommend the right pickup schedule and equipment.",
     icon: Calculator,
   },
   {
@@ -120,8 +120,8 @@ export default function HowItWorksPage() {
                 How It Works
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                One request reaches partner recyclers and suppliers in our
-                network. Here is what happens after you send it.
+                A straightforward four-step process from quote request to
+                scheduled cardboard bale pickup.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link
@@ -150,7 +150,7 @@ export default function HowItWorksPage() {
                   Four Steps
                 </h2>
                 <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                  From your request to a partner supplier&apos;s quote.
+                  From your initial inquiry to scheduled pickup and rebates.
                 </p>
               </div>
 
@@ -262,7 +262,7 @@ export default function HowItWorksPage() {
                 Ready to Get Started?
               </h2>
               <p className="text-xl text-primary-100 mb-8 leading-relaxed">
-                Send a free request and a partner supplier will follow up.
+                Send a free request for cardboard bale pickup or OCC pricing.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link

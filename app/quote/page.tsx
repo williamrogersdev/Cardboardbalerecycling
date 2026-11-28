@@ -77,7 +77,7 @@ export default function QuotePage() {
 
     if (result.kind === "ok") {
       setIsSuccess(true);
-      setMessage("Thank you for your request. We will pass it to partner suppliers in our network, and a partner will follow up with you.");
+      setMessage("Thank you for your request. Our team will review your details and follow up with a quote.");
       submissionId.current = newSubmissionId();
       reset();
     } else {
@@ -119,7 +119,7 @@ export default function QuotePage() {
       <HeroSection
         subtitle="📋 Free Quote Request"
         title="Get Your Custom Quote"
-        description="Tell us about your cardboard, your volume and where you are. We pass your request to partner suppliers in our network, and a partner follows up with a quote."
+        description="Tell us about your cardboard format, monthly volume, and location for a tailored pickup, buyback, or baler rental quote."
         primaryCta={{
           text: "Start Quote Form",
           href: "#quote-form",
@@ -135,8 +135,8 @@ export default function QuotePage() {
                 Request Your Free Quote
               </h2>
               <p className="text-xl text-gray-600">
-                Free and no obligation. Partner suppliers in our network
-                prepare the quotes.
+                Free and no obligation. Quotes and local service may be
+                coordinated with regional recycling providers.
               </p>
             </div>
 
@@ -149,7 +149,7 @@ export default function QuotePage() {
                   </h3>
                   <p className="text-green-700">
                     {message ||
-                      "Thank you for your request. We will pass it to partner suppliers in our network, and a partner will follow up with you."}
+                      "Thank you for your request. Our team will review your details and follow up with a quote."}
                   </p>
                 </div>
               </div>
@@ -774,7 +774,7 @@ export default function QuotePage() {
                       <div>
                         <div className="font-medium">Request Sent</div>
                         <div className="text-gray-600">
-                          Your request goes to partner suppliers in our network
+                          We review your cardboard volume, format, and location
                         </div>
                       </div>
                     </li>
@@ -783,9 +783,9 @@ export default function QuotePage() {
                         2
                       </div>
                       <div>
-                        <div className="font-medium">Partner Follow-Up</div>
+                        <div className="font-medium">Quote Follow-Up</div>
                         <div className="text-gray-600">
-                          A partner supplier contacts you to confirm details
+                          Our team contacts you to confirm dock access and details
                         </div>
                       </div>
                     </li>
@@ -796,7 +796,7 @@ export default function QuotePage() {
                       <div>
                         <div className="font-medium">Site Assessment</div>
                         <div className="text-gray-600">
-                          Some partners visit the site if needed
+                          Site walkthroughs available for high-volume facilities
                         </div>
                       </div>
                     </li>
