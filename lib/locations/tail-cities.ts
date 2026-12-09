@@ -2,7 +2,7 @@
 export const cityTail: Record<string, { h: string; p: string }> = {
   "arizona/phoenix": {
     h: "What Phoenix buyers look for",
-    p: "A Phoenix bale buyer wants dry, tightly strapped corrugated with few contaminants, and the dry climate makes the first part easy. The second part is where problems arise: warehouses that receive imported goods often have strapping, stretch film and slip sheets in the pile. Pull those out before baling. If you expect to rent a baler, mention the floor space and the power available, because three-phase service is common in industrial buildings but not in older strip centres. Retail chains with several stores can ask for one agreement across locations in the Valley.",
+    p: "A Phoenix bale buyer wants dry, tightly strapped corrugated with few contaminants, and the dry climate makes the first part easy. The second part is where problems arise: warehouses that receive imported goods often have strapping, stretch film and slip sheets in the pile. Pull those out before baling. If you expect to rent a baler, mention the floor space and the power available, because three-phase service is common in industrial buildings but not in older strip centers. Retail chains with several stores can ask for one agreement across locations in the Valley.",
   },
   "new-york/new-york-city": {
     h: "Bales, bundles and what fits in a New York building",
@@ -33,7 +33,7 @@ export const cityTail: Record<string, { h: string; p: string }> = {
     p: "Milwaukee's breweries ship cases and trays by the pallet, its food companies use heavy corrugated shippers, and the machinery plants of the Menomonee Valley and the south side receive parts in cartons. The state's landfill ban means every one of these businesses must recycle corrugated, which gives a solid regional market for bales. Wax-coated cartons are not banned from landfills, but they should be kept apart from clean corrugated because a mill will not accept them in a normal load. Describe your cartons when you request service, and mention any seasonal peaks, such as the summer festival season at the lakefront.",
   },
   "missouri/st.-louis": {
-    h: "St. Louis neighbourhoods and districts",
+    h: "St. Louis neighborhoods and districts",
     p: "St. Louis has older industrial districts along the river in the Soulard, Dutchtown and Carondelet areas, with warehouse and light-manufacturing sites that were built for rail rather than trucks. Newer parks in Earth City, Hazelwood and Chesterfield have wide aprons and modern docks. Downtown hotels and the stadium district have their own challenges: event weekends bring a sudden pile of boxes. Say whether your site is in the city, the county or across the river in Illinois, because the three have different municipal rules and sometimes different yards.",
   },
   "maryland/baltimore": {
@@ -54,7 +54,7 @@ export const cityTail: Record<string, { h: string; p: string }> = {
   },
   "arizona/tucson": {
     h: "Tucson's smaller scale",
-    p: "Compared with Phoenix, Tucson has fewer very large warehouses, so volume per site is often modest. That makes pickup a better fit than a baler for most businesses unless you ship regularly in trailer quantities. Pooling cardboard with neighbours in an industrial park, a strip mall or a medical complex can make the load large enough for a yard to take. If you are a restaurant or shop in the central city or near the university, ask for scheduled collection of flattened boxes. Sites in Marana or near the airport may be reached from Phoenix-area routes.",
+    p: "Compared with Phoenix, Tucson has fewer very large warehouses, so volume per site is often modest. That makes pickup a better fit than a baler for most businesses unless you ship regularly in trailer quantities. Pooling cardboard with neighbors in an industrial park, a strip mall or a medical complex can make the load large enough for a yard to take. If you are a restaurant or shop in the central city or near the university, ask for scheduled collection of flattened boxes. Sites in Marana or near the airport may be reached from Phoenix-area routes.",
   },
   "tennessee/knoxville": {
     h: "Practical details for East Tennessee",
@@ -86,7 +86,7 @@ export const cityTail: Record<string, { h: string; p: string }> = {
   },
   "new-jersey/newark": {
     h: "Newark's dense industrial grid",
-    p: "Newark and its neighbours Elizabeth, Kearny, Harrison and Secaucus form one of the densest industrial areas in the United States. Truck traffic is intense, and many streets lack room for long trailers. Sites close to the port may fill several trailers a day, while older buildings in the Ironbound and downtown may have no dock at all. Mention your dock height, how many doors you have and whether your landlord restricts pickup hours. New Jersey's county-level lists of designated recyclables mean your county or municipality may give additional instructions.",
+    p: "Newark and its neighbors Elizabeth, Kearny, Harrison and Secaucus form one of the densest industrial areas in the United States. Truck traffic is intense, and many streets lack room for long trailers. Sites close to the port may fill several trailers a day, while older buildings in the Ironbound and downtown may have no dock at all. Mention your dock height, how many doors you have and whether your landlord restricts pickup hours. New Jersey's county-level lists of designated recyclables mean your county or municipality may give additional instructions.",
   },
   "florida/orlando": {
     h: "Orlando's three kinds of customer",
@@ -114,7 +114,7 @@ export const cityTail: Record<string, { h: string; p: string }> = {
   },
   "vermont/burlington": {
     h: "Small sites, shared services",
-    p: "Burlington's businesses are mostly small, which makes shared services appealing. A group of tenants in an industrial building may split a compactor or a baler, and a downtown restaurant group may share a pickup route. The city and the Chittenden Solid Waste District have programmes for businesses that you may want to explore alongside any bale buyer. Describe your volume and tell us if you can store enough to fill a trailer. Winters are cold and lake-effect snow is common, so keep bales covered and docks clear.",
+    p: "Burlington's businesses are mostly small, which makes shared services appealing. A group of tenants in an industrial building may split a compactor or a baler, and a downtown restaurant group may share a pickup route. The city and the Chittenden Solid Waste District have programs for businesses that you may want to explore alongside any bale buyer. Describe your volume and tell us if you can store enough to fill a trailer. Winters are cold and lake-effect snow is common, so keep bales covered and docks clear.",
   },
   "new-york/rochester": {
     h: "Monroe County's mix of old and new",
@@ -133,7 +133,7 @@ export const cityTail: Record<string, { h: string; p: string }> = {
     p: "Bismarck-Mandan is a hub for a very large area, so yards that serve it may also reach towns like Dickinson, Minot and Jamestown on a monthly or on-call basis. If you are outside the metro, tell us your town and your volume. A single trailer load of baled cardboard from a farm-supply store, a grocery wholesaler or a manufacturing plant may be enough to justify a stop. Keep bales indoors in winter, since blowing snow packs into stacks and ice weakens straps.",
   },
   "colorado/denver": {
-    h: "Denver's neighbourhoods",
+    h: "Denver's neighborhoods",
     p: "Denver's warehouse and industrial areas are concentrated in the north and east, around Commerce City, Montbello and Aurora. The River North Art District and Highlands have restaurants and breweries with limited alley space. Downtown has a large number of hotels and offices. Greeley's beef plants and dairy operations lie about an hour north. Describe your location and your dock, and mention if you rely on weekend collections for events at stadiums or the convention center.",
   },
   "oregon/eugene": {

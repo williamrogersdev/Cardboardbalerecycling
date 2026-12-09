@@ -70,7 +70,7 @@ export const statesB: Record<string, LocationContent> = {
     sections: [
       {
         h: "The Kansas City side",
-        p: "Overland Park and Kansas City, Kansas, share the metro area with Missouri. Rail yards, I-35, I-70 and I-435 make this a distribution centre, so yards often serve both sides of the state line.",
+        p: "Overland Park and Kansas City, Kansas, share the metro area with Missouri. Rail yards, I-35, I-70 and I-435 make this a distribution center, so yards often serve both sides of the state line.",
       },
       {
         h: "Wichita's aircraft industry",
@@ -100,7 +100,7 @@ export const statesB: Record<string, LocationContent> = {
     sections: [
       {
         h: "Louisville's package economy",
-        p: "UPS runs a global air hub at Louisville International, and that draws warehouses, fulfilment and parcel-related businesses along I-65, I-64 and I-71. Plenty of corrugated moves through the area.",
+        p: "UPS runs a global air hub at Louisville International, and that draws warehouses, fulfillment and parcel-related businesses along I-65, I-64 and I-71. Plenty of corrugated moves through the area.",
       },
       {
         h: "Bourbon and cartons",
@@ -186,7 +186,7 @@ export const statesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Maryland: Port of Baltimore, Frederick, Rockville and I-95 corridor warehouses.",
     intro:
-      "Maryland packs a port, a biotech corridor and the I-95 warehouse belt into a small state. Baltimore is the centre, with Washington's suburbs on one side and Frederick on the other.",
+      "Maryland packs a port, a biotech corridor and the I-95 warehouse belt into a small state. Baltimore is the center, with Washington's suburbs on one side and Frederick on the other.",
     sections: [
       {
         h: "Baltimore's port and warehouses",
@@ -204,7 +204,7 @@ export const statesB: Record<string, LocationContent> = {
     faq: [
       {
         q: "Do you cover Washington suburbs in Maryland?",
-        a: "Yes. Rockville and neighbouring communities are commonly served by Washington-area yards.",
+        a: "Yes. Rockville and neighboring communities are commonly served by Washington-area yards.",
       },
       {
         q: "Is the port a source of cardboard?",
@@ -348,7 +348,7 @@ export const statesB: Record<string, LocationContent> = {
       },
       {
         h: "Springfield and the Ozarks",
-        p: "Springfield is the hub of southwest Missouri, home to Bass Pro Shops' headquarters and several distribution centres. It is roughly 165 miles from Kansas City and 210 from St. Louis.",
+        p: "Springfield is the hub of southwest Missouri, home to Bass Pro Shops' headquarters and several distribution centers. It is roughly 165 miles from Kansas City and 210 from St. Louis.",
       },
     ],
     faq: [
@@ -370,11 +370,11 @@ export const statesB: Record<string, LocationContent> = {
     sections: [
       {
         h: "Three markets far apart",
-        p: "Billings sits on I-90 in the southeast, Missoula in the west near I-90 and US-93, and Great Falls on I-15 in the north-centre. Billings to Missoula is about 340 miles.",
+        p: "Billings sits on I-90 in the southeast, Missoula in the west near I-90 and US-93, and Great Falls on I-15 in the north-center. Billings to Missoula is about 340 miles.",
       },
       {
         h: "Refineries, ranches and retail",
-        p: "Billings has several oil refineries and a busy medical and retail centre. Missoula is a university town with a growing warehouse base. Agriculture around Great Falls adds supply shipments.",
+        p: "Billings has several oil refineries and a busy medical and retail center. Missoula is a university town with a growing warehouse base. Agriculture around Great Falls adds supply shipments.",
       },
       {
         h: "Winter storage",
@@ -434,7 +434,7 @@ export const statesB: Record<string, LocationContent> = {
       },
       {
         h: "Reno and the industrial park",
-        p: "The Tahoe-Reno Industrial Center east of Reno houses distribution centres and a major battery factory. I-80 connects it to Sacramento and the Bay Area.",
+        p: "The Tahoe-Reno Industrial Center east of Reno houses distribution centers and a major battery factory. I-80 connects it to Sacramento and the Bay Area.",
       },
       {
         h: "Desert heat and long stretches",

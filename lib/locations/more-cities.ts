@@ -3,7 +3,7 @@
 export const cityMore: Record<string, { h: string; p: string }> = {
   "california/los-angeles": {
     h: "Counties and districts reached",
-    p: "Requests from Los Angeles, Orange, Riverside and San Bernardino counties are all handled from here. Vernon alone has food manufacturers employing almost 10,700 workers, and City of Industry, Santa Fe Springs, Commerce, Carson and Rancho Dominguez are industrial centres of their own. The Alameda Corridor, a 20-mile freight rail line, ties the two ports to the rail yards near downtown.",
+    p: "Requests from Los Angeles, Orange, Riverside and San Bernardino counties are all handled from here. Vernon alone has food manufacturers employing almost 10,700 workers, and City of Industry, Santa Fe Springs, Commerce, Carson and Rancho Dominguez are industrial centers of their own. The Alameda Corridor, a 20-mile freight rail line, ties the two ports to the rail yards near downtown.",
   },
   "california/san-francisco": {
     h: "Reaching the wider Bay Area",
@@ -43,7 +43,7 @@ export const cityMore: Record<string, { h: string; p: string }> = {
   },
   "florida/tampa": {
     h: "Routes around the bay",
-    p: "Hillsborough, Pinellas, Pasco and Polk counties are the working service area. I-4 runs east to Lakeland and Orlando, I-75 north and south, and I-275 across the bay to St. Petersburg. Distribution centres cluster in Brandon, Plant City and Ruskin, with food-service and grocery warehouses close to the port.",
+    p: "Hillsborough, Pinellas, Pasco and Polk counties are the working service area. I-4 runs east to Lakeland and Orlando, I-75 north and south, and I-275 across the bay to St. Petersburg. Distribution centers cluster in Brandon, Plant City and Ruskin, with food-service and grocery warehouses close to the port.",
   },
   "florida/jacksonville": {
     h: "What moves through JAXPORT",
@@ -51,7 +51,7 @@ export const cityMore: Record<string, { h: string; p: string }> = {
   },
   "new-york/new-york-city": {
     h: "Boroughs and scale",
-    p: "Hunts Point in the Bronx is a food distribution centre of three cooperative markets that supplies about a quarter of the city's produce. Elsewhere, Brooklyn's waterfront warehouses, Queens' airport-area freight and Staten Island's industrial parks produce baleable cardboard. Manhattan sites mostly produce flat boxes and are served by private carters.",
+    p: "Hunts Point in the Bronx is a food distribution center of three cooperative markets that supplies about a quarter of the city's produce. Elsewhere, Brooklyn's waterfront warehouses, Queens' airport-area freight and Staten Island's industrial parks produce baleable cardboard. Manhattan sites mostly produce flat boxes and are served by private carters.",
   },
   "new-york/buffalo": {
     h: "The Niagara Frontier",
@@ -95,7 +95,7 @@ export const cityMore: Record<string, { h: string; p: string }> = {
   },
   "michigan/detroit": {
     h: "Southeast Michigan",
-    p: "Wayne, Oakland, Macomb, Washtenaw, Monroe and St. Clair counties are all covered. The Detroit region builds about 1.7 million vehicles a year and has 25 OEM headquarters and technology centres. Stellantis assembly plants in Sterling Heights and Detroit employ thousands. The Gordie Howe International Bridge opened in July 2026, adding a second major truck crossing.",
+    p: "Wayne, Oakland, Macomb, Washtenaw, Monroe and St. Clair counties are all covered. The Detroit region builds about 1.7 million vehicles a year and has 25 OEM headquarters and technology centers. Stellantis assembly plants in Sterling Heights and Detroit employ thousands. The Gordie Howe International Bridge opened in July 2026, adding a second major truck crossing.",
   },
   "new-jersey/newark": {
     h: "Essex, Hudson and beyond",
@@ -103,7 +103,7 @@ export const cityMore: Record<string, { h: string; p: string }> = {
   },
   "washington/seattle": {
     h: "Puget Sound routes",
-    p: "King, Pierce and Snohomish counties are the core. I-5 links Everett, Seattle and Tacoma, and I-90 and SR-18 reach Issaquah, Kent and Auburn, where many distribution centres sit. The Northwest Seaport Alliance combines the Seattle and Tacoma harbours, and Renton and Everett host Boeing plants.",
+    p: "King, Pierce and Snohomish counties are the core. I-5 links Everett, Seattle and Tacoma, and I-90 and SR-18 reach Issaquah, Kent and Auburn, where many distribution centers sit. The Northwest Seaport Alliance combines the Seattle and Tacoma harbors, and Renton and Everett host Boeing plants.",
   },
   "arizona/phoenix": {
     h: "Maricopa County and beyond",
@@ -127,7 +127,7 @@ export const cityMore: Record<string, { h: string; p: string }> = {
   },
   "missouri/st.-louis": {
     h: "Both sides of the river",
-    p: "St. Louis city and county, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois make up the metro. I-70, I-44, I-55, I-64 and I-270 are the main roads. River terminals and rail yards in the area move bulk freight, and the brewing and food sectors are close neighbours.",
+    p: "St. Louis city and county, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois make up the metro. I-70, I-44, I-55, I-64 and I-270 are the main roads. River terminals and rail yards in the area move bulk freight, and the brewing and food sectors are close neighbors.",
   },
   "missouri/kansas-city": {
     h: "Counties in two states",
@@ -167,7 +167,7 @@ export const cityMore: Record<string, { h: string; p: string }> = {
   },
   "oklahoma/oklahoma-city": {
     h: "Central Oklahoma",
-    p: "Oklahoma County is the core, with Cleveland, Canadian, Grady, Logan, McClain, Lincoln and Pottawatomie counties in range. Greater Oklahoma City has more than 156 million square feet of industrial space. Hobby Lobby supplies more than 900 stores from its distribution centre, Amazon has over 3.5 million square feet of distribution space, and Will Rogers airport has a Foreign-Trade Zone beside it.",
+    p: "Oklahoma County is the core, with Cleveland, Canadian, Grady, Logan, McClain, Lincoln and Pottawatomie counties in range. Greater Oklahoma City has more than 156 million square feet of industrial space. Hobby Lobby supplies more than 900 stores from its distribution center, Amazon has over 3.5 million square feet of distribution space, and Will Rogers airport has a Foreign-Trade Zone beside it.",
   },
   "louisiana/new-orleans": {
     h: "Greater New Orleans",

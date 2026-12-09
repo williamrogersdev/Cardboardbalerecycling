@@ -10,7 +10,7 @@ export const statesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Albuquerque and Rio Rancho",
-        p: "Albuquerque is the state's logistics centre, at the crossing of I-25 and I-40. Rio Rancho, on its northwest edge, is home to a large Intel fabrication site, and the supply chain behind it ships a lot of boxed material.",
+        p: "Albuquerque is the state's logistics center, at the crossing of I-25 and I-40. Rio Rancho, on its northwest edge, is home to a large Intel fabrication site, and the supply chain behind it ships a lot of boxed material.",
       },
       {
         h: "Las Cruces and the border",
@@ -70,7 +70,7 @@ export const statesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Charlotte and I-85",
-        p: "Charlotte is a banking centre and a regional rail and trucking hub. Warehouses fill the I-85 and I-77 corridors, with Gastonia and Concord just outside the city.",
+        p: "Charlotte is a banking center and a regional rail and trucking hub. Warehouses fill the I-85 and I-77 corridors, with Gastonia and Concord just outside the city.",
       },
       {
         h: "The Triangle and Greensboro",
@@ -96,7 +96,7 @@ export const statesC: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in North Dakota: Fargo, Bismarck and Grand Forks along I-29 and I-94.",
     intro:
-      "North Dakota's cardboard is clustered in a few places: Fargo on the Minnesota border, Bismarck in the centre and Grand Forks to the north. Agriculture and oil underpin the economy.",
+      "North Dakota's cardboard is clustered in a few places: Fargo on the Minnesota border, Bismarck in the center and Grand Forks to the north. Agriculture and oil underpin the economy.",
     sections: [
       {
         h: "Fargo and the Red River Valley",
@@ -160,7 +160,7 @@ export const statesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Oklahoma City and Norman",
-        p: "Oklahoma City has a major air force depot at Tinker, energy companies and distribution centres. Norman is a university town 20 miles south on I-35.",
+        p: "Oklahoma City has a major air force depot at Tinker, energy companies and distribution centers. Norman is a university town 20 miles south on I-35.",
       },
       {
         h: "Tulsa and the Port of Catoosa",
@@ -310,7 +310,7 @@ export const statesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Sioux Falls",
-        p: "Sioux Falls, on I-29 and I-90, has a large pork plant, banks and distribution centres. Its metro holds a big share of the state's businesses.",
+        p: "Sioux Falls, on I-29 and I-90, has a large pork plant, banks and distribution centers. Its metro holds a big share of the state's businesses.",
       },
       {
         h: "Rapid City and the Black Hills",
@@ -464,7 +464,7 @@ export const statesC: Record<string, LocationContent> = {
       },
       {
         h: "Richmond",
-        p: "Richmond lies on I-95 and I-64, about 90 miles from Norfolk, and has distribution centres along those routes.",
+        p: "Richmond lies on I-95 and I-64, about 90 miles from Norfolk, and has distribution centers along those routes.",
       },
       {
         h: "Shenandoah and southwest",
@@ -490,7 +490,7 @@ export const statesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Seattle and Tacoma",
-        p: "The Northwest Seaport Alliance combines the two harbours. Boeing's Everett plant and Amazon's headquarters shape regional business.",
+        p: "The Northwest Seaport Alliance combines the two harbors. Boeing's Everett plant and Amazon's headquarters shape regional business.",
       },
       {
         h: "Apples and the Yakima Valley",
@@ -554,7 +554,7 @@ export const statesC: Record<string, LocationContent> = {
       },
       {
         h: "Green Bay and the Fox Valley",
-        p: "Green Bay, Appleton and neighbouring towns are historic paper centres. I-41 connects them with Milwaukee, about 120 miles south.",
+        p: "Green Bay, Appleton and neighboring towns are historic paper centers. I-41 connects them with Milwaukee, about 120 miles south.",
       },
       {
         h: "Milwaukee and Madison",
@@ -580,7 +580,7 @@ export const statesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Cheyenne and the rail line",
-        p: "Cheyenne is on the Union Pacific main line and I-80, with data centres and distribution warehouses. Denver is only about 100 miles south.",
+        p: "Cheyenne is on the Union Pacific main line and I-80, with data centers and distribution warehouses. Denver is only about 100 miles south.",
       },
       {
         h: "Casper's energy economy",

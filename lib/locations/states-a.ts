@@ -70,7 +70,7 @@ export const statesA: Record<string, LocationContent> = {
     sections: [
       {
         h: "Produce, distribution and the border",
-        p: "In winter, Nogales is a major crossing for Mexican fresh produce, and some of it is repacked and shipped from Santa Cruz County warehouses. That repacking produces a large amount of cardboard, and it is seasonal. Phoenix and Tucson add steady cardboard from retail, e-commerce fulfilment and food distributors.",
+        p: "In winter, Nogales is a major crossing for Mexican fresh produce, and some of it is repacked and shipped from Santa Cruz County warehouses. That repacking produces a large amount of cardboard, and it is seasonal. Phoenix and Tucson add steady cardboard from retail, e-commerce fulfillment and food distributors.",
       },
       {
         h: "Heat is a handling issue",
@@ -167,7 +167,7 @@ export const statesA: Record<string, LocationContent> = {
         p: "I-70 west of Denver crosses passes where chain laws and closures can interrupt trucks. Ski-town businesses in Summit, Eagle and Pitkin counties therefore plan pickups with some slack. Snow-wet cardboard is a problem, so cover bales.",
       },
       {
-        h: "Dry air, fewer mould problems",
+        h: "Dry air, fewer mold problems",
         p: "Colorado's low humidity helps keep stored cardboard clean, though spring snowmelt and storms still count.",
       },
     ],
@@ -190,7 +190,7 @@ export const statesA: Record<string, LocationContent> = {
     sections: [
       {
         h: "I-95, I-91 and I-84 coverage",
-        p: "I-95 runs the coast through Stamford and New Haven, I-91 climbs the river to Hartford and I-84 crosses the middle of the state. Small yards usually cover one of these corridors and hand off to a neighbouring route at the border with Massachusetts or New York.",
+        p: "I-95 runs the coast through Stamford and New Haven, I-91 climbs the river to Hartford and I-84 crosses the middle of the state. Small yards usually cover one of these corridors and hand off to a neighboring route at the border with Massachusetts or New York.",
       },
       {
         h: "Aerospace, insurance and retail",
@@ -227,7 +227,7 @@ export const statesA: Record<string, LocationContent> = {
         p: "Sussex County runs on poultry, with processors, hatcheries and feed mills spread through Georgetown, Millsboro and the surrounding towns. Plants there ship in cartons and receive supplies on pallets.",
       },
       {
-        h: "Neighbouring metros",
+        h: "Neighboring metros",
         p: "Wilmington is about 30 miles from Philadelphia, and yards in either market may reach you. Dover is central, with the Air Force base and state offices.",
       },
     ],

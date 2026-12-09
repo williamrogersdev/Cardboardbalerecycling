@@ -26,11 +26,11 @@ export const cityExtras: Record<string, { h: string; p: string }> = {
   },
   "texas/austin": {
     h: "Specifics for Austin",
-    p: "Factory and supplier sites should give weekly volume and strapping details. Restaurants and shops near downtown should mention alley access and their delivery windows. Event organisers should give dates and venue well ahead, since weekends in the city book quickly.",
+    p: "Factory and supplier sites should give weekly volume and strapping details. Restaurants and shops near downtown should mention alley access and their delivery windows. Event organizers should give dates and venue well ahead, since weekends in the city book quickly.",
   },
   "texas/san-antonio": {
     h: "Matching your request to a route",
-    p: "Tell us whether you are on the south side near the auto plants, in the northwest near the medical centre, or downtown. Give volume and dock information, and mention whether you also ship pallets back across the border region.",
+    p: "Tell us whether you are on the south side near the auto plants, in the northwest near the medical center, or downtown. Give volume and dock information, and mention whether you also ship pallets back across the border region.",
   },
   "florida/miami": {
     h: "Separating wet and dry boxes",
@@ -54,7 +54,7 @@ export const cityExtras: Record<string, { h: string; p: string }> = {
   },
   "new-york/buffalo": {
     h: "Cross-border and local sites",
-    p: "Cross-dock warehouses should give weekly bales and mention any Canadian-labelled cartons, which are still plain corrugated. Smaller shops in the city and in nearby towns should give their ZIP and storage capacity, since snow can keep trucks away for a day.",
+    p: "Cross-dock warehouses should give weekly bales and mention any Canadian-labeled cartons, which are still plain corrugated. Smaller shops in the city and in nearby towns should give their ZIP and storage capacity, since snow can keep trucks away for a day.",
   },
   "illinois/chicago": {
     h: "Which Chicago route?",
@@ -66,7 +66,7 @@ export const cityExtras: Record<string, { h: string; p: string }> = {
   },
   "pennsylvania/pittsburgh": {
     h: "Navigating hills and rivers",
-    p: "Give your neighbourhood or municipality, because bridges and grades limit truck size in some parts of the region. Say whether you are on the Strip District's busy wholesale streets or in a quieter industrial park, and whether your dock is at street level.",
+    p: "Give your neighborhood or municipality, because bridges and grades limit truck size in some parts of the region. Say whether you are on the Strip District's busy wholesale streets or in a quieter industrial park, and whether your dock is at street level.",
   },
   "ohio/columbus": {
     h: "Warehouse or office?",
@@ -102,7 +102,7 @@ export const cityExtras: Record<string, { h: string; p: string }> = {
   },
   "washington/seattle": {
     h: "Wet-climate preparation",
-    p: "Say whether your cardboard is stored indoors, in a covered area or outside. Give your neighbourhood: SODO, Georgetown and South Park are industrial, while Capitol Hill and Ballard are mostly shops. State your access hours and whether you share a dock.",
+    p: "Say whether your cardboard is stored indoors, in a covered area or outside. Give your neighborhood: SODO, Georgetown and South Park are industrial, while Capitol Hill and Ballard are mostly shops. State your access hours and whether you share a dock.",
   },
   "arizona/phoenix": {
     h: "West Valley, East Valley or downtown",
@@ -150,7 +150,7 @@ export const cityExtras: Record<string, { h: string; p: string }> = {
   },
   "oregon/portland": {
     h: "East side or west side",
-    p: "Give your neighbourhood: Swan Island and Northwest industrial sites are in different truck zones from the Eastside Industrial District. Brewers should give weekly case volume, and Hillsboro tech suppliers should mention any foam packaging.",
+    p: "Give your neighborhood: Swan Island and Northwest industrial sites are in different truck zones from the Eastside Industrial District. Brewers should give weekly case volume, and Hillsboro tech suppliers should mention any foam packaging.",
   },
   "utah/salt-lake-city": {
     h: "Valley location matters",
@@ -161,8 +161,8 @@ export const cityExtras: Record<string, { h: string; p: string }> = {
     p: "Resorts should say whether they have a compactor or baler and how often it is serviced. Exhibitors and contractors should give show dates, hall and expected cartons. Warehouse sites in North Las Vegas should give weekly bales.",
   },
   "kentucky/louisville": {
-    h: "Parcel-hub neighbours",
-    p: "Fulfilment and parcel-related sites near the airport should state weekly bales and shift hours. Distillery and bottling sites should describe cartons and dividers. Downtown and Highlands businesses should give alley access.",
+    h: "Parcel-hub neighbors",
+    p: "Fulfillment and parcel-related sites near the airport should state weekly bales and shift hours. Distillery and bottling sites should describe cartons and dividers. Downtown and Highlands businesses should give alley access.",
   },
   "oklahoma/oklahoma-city": {
     h: "Storm-ready storage",

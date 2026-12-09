@@ -10,7 +10,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   arizona: {
     h: "Industries and corridors",
-    p: "Metro Phoenix has grocery distribution, e-commerce fulfilment and semiconductor supply chains, and Tucson adds aerospace and defence suppliers. I-10 carries freight between California and Texas through the state, and I-17 links Phoenix with Flagstaff and the north. Yuma's winter vegetable growers and packers along the Colorado River are a further source of boxes between late autumn and early spring.",
+    p: "Metro Phoenix has grocery distribution, e-commerce fulfillment and semiconductor supply chains, and Tucson adds aerospace and defense suppliers. I-10 carries freight between California and Texas through the state, and I-17 links Phoenix with Flagstaff and the north. Yuma's winter vegetable growers and packers along the Colorado River are a further source of boxes between late autumn and early spring.",
   },
   arkansas: {
     h: "Industries and corridors",
@@ -18,11 +18,11 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   california: {
     h: "Industries and corridors",
-    p: "California's cardboard comes from e-commerce fulfilment, grocery and food manufacturing, agriculture and the import trade. Southern California's ports feed the Inland Empire, where Ontario's air-cargo hub and thousands of warehouse acres sit along the I-10, I-15 and I-215. In the Central Valley, Fresno and Stockton packers use boxes for tree fruit and nuts, and I-5 and State Route 99 carry the loads north and south. The Bay Area's technology and biotech employers add smaller but frequent flows.",
+    p: "California's cardboard comes from e-commerce fulfillment, grocery and food manufacturing, agriculture and the import trade. Southern California's ports feed the Inland Empire, where Ontario's air-cargo hub and thousands of warehouse acres sit along the I-10, I-15 and I-215. In the Central Valley, Fresno and Stockton packers use boxes for tree fruit and nuts, and I-5 and State Route 99 carry the loads north and south. The Bay Area's technology and biotech employers add smaller but frequent flows.",
   },
   colorado: {
     h: "Industries and corridors",
-    p: "Denver's distribution centres, Colorado's craft breweries and food makers, and aerospace and bioscience employers along the Front Range produce most of the state's corrugated. I-25 runs the length of the Front Range from Cheyenne to Pueblo, I-70 crosses the mountains to Grand Junction, and I-76 heads northeast across the plains. Greeley and Fort Morgan add meat packing and dairy, and Grand Junction serves western slope retailers and energy suppliers.",
+    p: "Denver's distribution centers, Colorado's craft breweries and food makers, and aerospace and bioscience employers along the Front Range produce most of the state's corrugated. I-25 runs the length of the Front Range from Cheyenne to Pueblo, I-70 crosses the mountains to Grand Junction, and I-76 heads northeast across the plains. Greeley and Fort Morgan add meat packing and dairy, and Grand Junction serves western slope retailers and energy suppliers.",
   },
   connecticut: {
     h: "Industries and corridors",
@@ -38,7 +38,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   georgia: {
     h: "Industries and corridors",
-    p: "Atlanta is the centre of Georgia's cardboard flow: it sits within a two-day truck drive of a large share of the country's population, with Norfolk Southern and CSX intermodal terminals at Fairburn and Austell. Savannah handles imports and exports for the whole Southeast. In between, Macon and Augusta serve regional distribution, and the pine forests of the south feed paper and packaging plants.",
+    p: "Atlanta is the center of Georgia's cardboard flow: it sits within a two-day truck drive of a large share of the country's population, with Norfolk Southern and CSX intermodal terminals at Fairburn and Austell. Savannah handles imports and exports for the whole Southeast. In between, Macon and Augusta serve regional distribution, and the pine forests of the south feed paper and packaging plants.",
   },
   hawaii: {
     h: "Who produces the cardboard",
@@ -50,7 +50,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   illinois: {
     h: "Industries and corridors",
-    p: "Illinois generates cardboard from e-commerce fulfilment, food and beverage manufacturing, farm-equipment and machinery plants, and chemical suppliers. The state has some of the densest rail and highway networks in the country: I-55, I-57, I-80, I-90 and I-94 all converge on Chicago, with I-39 and I-74 connecting Rockford, Peoria and Bloomington. Grain-processing plants on the Illinois River and corn-belt feed mills add more.",
+    p: "Illinois generates cardboard from e-commerce fulfillment, food and beverage manufacturing, farm-equipment and machinery plants, and chemical suppliers. The state has some of the densest rail and highway networks in the country: I-55, I-57, I-80, I-90 and I-94 all converge on Chicago, with I-39 and I-74 connecting Rockford, Peoria and Bloomington. Grain-processing plants on the Illinois River and corn-belt feed mills add more.",
   },
   indiana: {
     h: "Industries and corridors",
@@ -62,7 +62,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   kansas: {
     h: "Industries and corridors",
-    p: "Kansas's cardboard comes from beef packing in the southwest, aircraft and aerospace in Wichita, oil-field supply, and distribution centres on the Kansas side of Kansas City. I-70 crosses the state from Kansas City to Colby, I-35 runs from Kansas City to Wichita along the Turnpike, and I-135 links Wichita with Salina.",
+    p: "Kansas's cardboard comes from beef packing in the southwest, aircraft and aerospace in Wichita, oil-field supply, and distribution centers on the Kansas side of Kansas City. I-70 crosses the state from Kansas City to Colby, I-35 runs from Kansas City to Wichita along the Turnpike, and I-135 links Wichita with Salina.",
   },
   kentucky: {
     h: "Industries and corridors",
@@ -98,7 +98,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   missouri: {
     h: "Industries and corridors",
-    p: "Missouri has automotive plants near Kansas City, brewing in St. Louis, aerospace and defence, and a large food and agriculture sector. Interstate 70 connects the two big cities, I-44 runs from St. Louis to Springfield and Joplin, and I-55 and I-29 serve the river valleys. Branson's seasonal tourism trade creates swings in the southwest.",
+    p: "Missouri has automotive plants near Kansas City, brewing in St. Louis, aerospace and defense, and a large food and agriculture sector. Interstate 70 connects the two big cities, I-44 runs from St. Louis to Springfield and Joplin, and I-55 and I-29 serve the river valleys. Branson's seasonal tourism trade creates swings in the southwest.",
   },
   montana: {
     h: "Industries and corridors",
@@ -106,7 +106,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   nebraska: {
     h: "Industries and corridors",
-    p: "Nebraska is a beef, grain and rail state. Union Pacific's main line follows I-80 across the state, and the Bailey Yard at North Platte is a large classification yard. Omaha has food, insurance and data-centre employers, and Lincoln has a university and manufacturing base. Beef plants at Grand Island, Lexington and Schuyler ship product in large cartons.",
+    p: "Nebraska is a beef, grain and rail state. Union Pacific's main line follows I-80 across the state, and the Bailey Yard at North Platte is a large classification yard. Omaha has food, insurance and data-center employers, and Lincoln has a university and manufacturing base. Beef plants at Grand Island, Lexington and Schuyler ship product in large cartons.",
   },
   nevada: {
     h: "Industries and corridors",
@@ -138,7 +138,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   ohio: {
     h: "Industries and corridors",
-    p: "Ohio's sources include automotive plants and suppliers, steel and metalworking, consumer-goods and food companies, hospital systems and a large warehouse sector. I-70, I-71, I-75, I-76, I-77 and I-90 give the state a dense grid, and the Ohio River and Lake Erie provide barge and lake freight. Rickenbacker in Columbus is a recognised inland port.",
+    p: "Ohio's sources include automotive plants and suppliers, steel and metalworking, consumer-goods and food companies, hospital systems and a large warehouse sector. I-70, I-71, I-75, I-76, I-77 and I-90 give the state a dense grid, and the Ohio River and Lake Erie provide barge and lake freight. Rickenbacker in Columbus is a recognized inland port.",
   },
   oklahoma: {
     h: "Industries and corridors",
@@ -154,11 +154,11 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   "rhode-island": {
     h: "Industries and corridors",
-    p: "Rhode Island has jewellery and metal manufacturers, boat builders, medical-device makers, and a large Amazon fulfilment centre in Johnston. ProvPort and Quonset's port handle bulk, autos and containers, and Quonset Business Park houses hundreds of companies. I-95, I-195 and I-295 connect the state to Boston and Connecticut.",
+    p: "Rhode Island has jewellery and metal manufacturers, boat builders, medical-device makers, and a large Amazon fulfillment center in Johnston. ProvPort and Quonset's port handle bulk, autos and containers, and Quonset Business Park houses hundreds of companies. I-95, I-195 and I-295 connect the state to Boston and Connecticut.",
   },
   "south-carolina": {
     h: "Industries and corridors",
-    p: "South Carolina's cardboard comes from automotive and tyre plants, textile mills, aerospace, port-driven warehousing and tourism. I-95, I-26, I-77 and I-85 form the grid, and the Charleston and Greer inland-port connections move containers by rail. Myrtle Beach's visitor economy adds a strong seasonal swing.",
+    p: "South Carolina's cardboard comes from automotive and tire plants, textile mills, aerospace, port-driven warehousing and tourism. I-95, I-26, I-77 and I-85 form the grid, and the Charleston and Greer inland-port connections move containers by rail. Myrtle Beach's visitor economy adds a strong seasonal swing.",
   },
   "south-dakota": {
     h: "Industries and corridors",
@@ -182,7 +182,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   virginia: {
     h: "Industries and corridors",
-    p: "Virginia's sources include the Port of Virginia, shipbuilding, defence suppliers, data-centre construction in Northern Virginia, food and tobacco processing, and a large retail distribution base. I-95, I-64, I-81 and I-85 form the grid. Smithfield's pork operations anchor the Tidewater area.",
+    p: "Virginia's sources include the Port of Virginia, shipbuilding, defense suppliers, data-center construction in Northern Virginia, food and tobacco processing, and a large retail distribution base. I-95, I-64, I-81 and I-85 form the grid. Smithfield's pork operations anchor the Tidewater area.",
   },
   washington: {
     h: "Industries and corridors",
@@ -190,7 +190,7 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   "west-virginia": {
     h: "Industries and corridors",
-    p: "West Virginia's sources include chemical plants along the Kanawha, aluminium and metals manufacturing, hospital systems, coal-country retail and warehouses along the Ohio River. I-64, I-77 and I-79 are the main roads, with the Appalachian Corridor Highways extending service. Barge terminals along the Ohio River move bulk freight.",
+    p: "West Virginia's sources include chemical plants along the Kanawha, aluminum and metals manufacturing, hospital systems, coal-country retail and warehouses along the Ohio River. I-64, I-77 and I-79 are the main roads, with the Appalachian Corridor Highways extending service. Barge terminals along the Ohio River move bulk freight.",
   },
   wisconsin: {
     h: "Industries and corridors",
@@ -198,6 +198,6 @@ export const stateMore: Record<string, { h: string; p: string }> = {
   },
   wyoming: {
     h: "Industries and corridors",
-    p: "Wyoming's sources are energy-supply yards, data centres and warehouses in the Cheyenne area, retail and healthcare in Casper and Cody, and tourism in Jackson and Yellowstone gateway towns. I-80 follows the Union Pacific line across the south, I-25 runs from Cheyenne to Buffalo, and I-90 serves Sheridan and Gillette.",
+    p: "Wyoming's sources are energy-supply yards, data centers and warehouses in the Cheyenne area, retail and healthcare in Casper and Cody, and tourism in Jackson and Yellowstone gateway towns. I-80 follows the Union Pacific line across the south, I-25 runs from Cheyenne to Buffalo, and I-90 serves Sheridan and Gillette.",
   },
 };

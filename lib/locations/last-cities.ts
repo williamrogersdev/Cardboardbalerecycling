@@ -13,7 +13,7 @@ export const cityLast: Record<
     h: "Working within the city's limits",
     p: "San Francisco's rules push most businesses toward three streams: recycling, compost and landfill. Cardboard goes in the recycling stream, ideally flattened and free of food. Because many buildings share bins, ask your property manager what the collection arrangement is before requesting a new service. Smaller restaurants can often cut their pickup frequency by breaking down boxes as soon as they are emptied.",
     q: "What about greasy pizza boxes?",
-    a: "Food-soiled cardboard generally belongs in the compost stream under the city's programme, not with clean corrugated. Check with your hauler.",
+    a: "Food-soiled cardboard generally belongs in the compost stream under the city's program, not with clean corrugated. Check with your hauler.",
   },
   "california/san-diego": {
     h: "Border-trade cardboard",
@@ -35,13 +35,13 @@ export const cityLast: Record<
   },
   "texas/dallas": {
     h: "Warehouse and retail patterns",
-    p: "Dallas-Fort Worth's warehouses tend to receive in the morning and ship in the afternoon, which means cardboard builds up mid-day. Ask a yard to schedule pickups after the morning rush. Retail centres and big-box stores in the suburbs usually need only a weekly pickup of baled stock and are easy to combine along a route like I-635 or SH-121.",
+    p: "Dallas-Fort Worth's warehouses tend to receive in the morning and ship in the afternoon, which means cardboard builds up mid-day. Ask a yard to schedule pickups after the morning rush. Retail centers and big-box stores in the suburbs usually need only a weekly pickup of baled stock and are easy to combine along a route like I-635 or SH-121.",
     q: "Is Fort Worth the same route as Dallas?",
     a: "Often, since they are about 30 miles apart, but large sites near Alliance may have their own.",
   },
   "texas/austin": {
     h: "Growth and short notice",
-    p: "Austin is growing quickly, and new businesses open and close in the same strip centres. If you are starting a new site, tell us your opening date so a pickup begins when your first deliveries arrive. Construction sites around the city also generate large quantities of boxed fixtures and appliances during build-out, which can be collected as a one-time job.",
+    p: "Austin is growing quickly, and new businesses open and close in the same strip centers. If you are starting a new site, tell us your opening date so a pickup begins when your first deliveries arrive. Construction sites around the city also generate large quantities of boxed fixtures and appliances during build-out, which can be collected as a one-time job.",
     q: "Is Round Rock part of Austin's routes?",
     a: "Yes, it is about 20 miles north on I-35.",
   },
@@ -59,7 +59,7 @@ export const cityLast: Record<
   },
   "florida/orlando": {
     h: "Event-driven volume",
-    p: "Orlando's convention season, theme-park holiday peaks and school-break weeks create demand spikes that a standing weekly pickup cannot absorb. If your business has predictable peaks, say so and ask for a flexible schedule. Hotels that share a loading dock with neighbours should name the dock manager as a contact.",
+    p: "Orlando's convention season, theme-park holiday peaks and school-break weeks create demand spikes that a standing weekly pickup cannot absorb. If your business has predictable peaks, say so and ask for a flexible schedule. Hotels that share a loading dock with neighbors should name the dock manager as a contact.",
     q: "Do you serve Kissimmee and Winter Park?",
     a: "Yes, they are part of the Orlando routes.",
   },
@@ -71,7 +71,7 @@ export const cityLast: Record<
   },
   "florida/jacksonville": {
     h: "Vehicles, food and rail",
-    p: "Auto-processing sites at the port ship parts and accessories in cartons, grocery and beverage warehouses use trays and cases, and rail-served distribution centres generate full trailers. Because Jacksonville is the biggest city by land area in the contiguous states, drive time between sites is real; send your ZIP so a route can be judged accurately.",
+    p: "Auto-processing sites at the port ship parts and accessories in cartons, grocery and beverage warehouses use trays and cases, and rail-served distribution centers generate full trailers. Because Jacksonville is the biggest city by land area in the contiguous states, drive time between sites is real; send your ZIP so a route can be judged accurately.",
     q: "Do you serve the Beaches and Orange Park?",
     a: "Yes, as part of the Jacksonville routes, typically as pickup of flattened cardboard.",
   },
@@ -107,7 +107,7 @@ export const cityLast: Record<
   },
   "ohio/columbus": {
     h: "E-commerce and retail",
-    p: "Central Ohio has some of the busiest returns and fulfilment sites in the Midwest, and those sites send out lots of mixed packaging. Separate paper void-fill and clean boxes from plastic mailers before baling. Retail headquarters and test-store sites, by contrast, produce occasional large clear-outs, which are suited to one-off collections.",
+    p: "Central Ohio has some of the busiest returns and fulfillment sites in the Midwest, and those sites send out lots of mixed packaging. Separate paper void-fill and clean boxes from plastic mailers before baling. Retail headquarters and test-store sites, by contrast, produce occasional large clear-outs, which are suited to one-off collections.",
     q: "Is Dublin or Westerville included?",
     a: "Yes, both are in the Columbus metro.",
   },
@@ -125,7 +125,7 @@ export const cityLast: Record<
   },
   "georgia/atlanta": {
     h: "Traffic and timing",
-    p: "I-285 and the downtown connector are among the most congested stretches in the Southeast, so pickup times matter. Early-morning or mid-day slots tend to run smoothly. Warehouses in Fulton and Clayton counties that run multiple shifts can offer evening pickup, which many yards favour.",
+    p: "I-285 and the downtown connector are among the most congested stretches in the Southeast, so pickup times matter. Early-morning or mid-day slots tend to run smoothly. Warehouses in Fulton and Clayton counties that run multiple shifts can offer evening pickup, which many yards favor.",
     q: "Do you serve Alpharetta, Marietta and Decatur?",
     a: "Yes, they are part of the Atlanta routes.",
   },
@@ -137,7 +137,7 @@ export const cityLast: Record<
   },
   "north-carolina/charlotte": {
     h: "Banking, racing and logistics",
-    p: "Charlotte's economy is more varied than its skyline suggests. Distribution centres in Concord and Gastonia are the best fit for bale quotes, while uptown offices and restaurants lean on pickup. Motorsports teams and suppliers around Mooresville produce parts cartons in cycles tied to the racing calendar.",
+    p: "Charlotte's economy is more varied than its skyline suggests. Distribution centers in Concord and Gastonia are the best fit for bale quotes, while uptown offices and restaurants lean on pickup. Motorsports teams and suppliers around Mooresville produce parts cartons in cycles tied to the racing calendar.",
     q: "Do you serve Rock Hill and Fort Mill?",
     a: "Yes, York County in South Carolina is part of the Charlotte area.",
   },
@@ -155,7 +155,7 @@ export const cityLast: Record<
   },
   "washington/seattle": {
     h: "Seattle practicalities",
-    p: "Seattle's hilly streets and narrow alleys limit truck size in some neighbourhoods. If your building is on a steep grade or has overhead wires, mention it. In the industrial areas near the harbour, tight dock hours and shared loading areas are the main constraints, and warehouses in Kent and Auburn have easier truck access.",
+    p: "Seattle's hilly streets and narrow alleys limit truck size in some neighborhoods. If your building is on a steep grade or has overhead wires, mention it. In the industrial areas near the harbor, tight dock hours and shared loading areas are the main constraints, and warehouses in Kent and Auburn have easier truck access.",
     q: "Is Bellevue included?",
     a: "Yes, the Eastside is part of the Seattle routes.",
   },
@@ -185,7 +185,7 @@ export const cityLast: Record<
   },
   "indiana/indianapolis": {
     h: "Warehouses and race weekends",
-    p: "Warehouses in the I-465 ring are the main source of baleable cardboard, but Speedway and the downtown stadiums produce short bursts around major events. Event organisers should send dates and venue far in advance, since race and convention weekends fill hotel and restaurant calendars.",
+    p: "Warehouses in the I-465 ring are the main source of baleable cardboard, but Speedway and the downtown stadiums produce short bursts around major events. Event organizers should send dates and venue far in advance, since race and convention weekends fill hotel and restaurant calendars.",
     q: "Does Greenwood belong to the Indianapolis routes?",
     a: "Yes, it is about 15 miles south on I-65.",
   },
@@ -197,7 +197,7 @@ export const cityLast: Record<
   },
   "missouri/kansas-city": {
     h: "Auto suppliers and distribution",
-    p: "Kansas City's automotive suppliers deliver to just-in-time schedules, so missed pickups can block a dock. Distribution centres in the Northland and along I-435 produce steady loads. Tell us which side of the state line you are on, since licences and routes are set up by state.",
+    p: "Kansas City's automotive suppliers deliver to just-in-time schedules, so missed pickups can block a dock. Distribution centers in the Northland and along I-435 produce steady loads. Tell us which side of the state line you are on, since licenses and routes are set up by state.",
     q: "Is Independence part of the Kansas City routes?",
     a: "Yes, it is about 10 miles east of downtown.",
   },
@@ -221,7 +221,7 @@ export const cityLast: Record<
   },
   "minnesota/minneapolis": {
     h: "Medtech, food and retail",
-    p: "Medical-device manufacturers use cleanroom-grade packaging that is mostly plastic, and their outer corrugated is separate and recyclable. Food plants and retail distribution centres generate full trailers weekly. In winter, plan for subzero starts and truck drivers' limited hours on icy roads.",
+    p: "Medical-device manufacturers use cleanroom-grade packaging that is mostly plastic, and their outer corrugated is separate and recyclable. Food plants and retail distribution centers generate full trailers weekly. In winter, plan for subzero starts and truck drivers' limited hours on icy roads.",
     q: "Do you serve Bloomington and Eden Prairie?",
     a: "Yes, both are part of the Twin Cities routes.",
   },
@@ -250,8 +250,8 @@ export const cityLast: Record<
     a: "Yes, it is across the river and part of the same metro.",
   },
   "oklahoma/oklahoma-city": {
-    h: "Distribution and defence",
-    p: "Oklahoma City's big distributors, including Amazon, UPS and Hobby Lobby, run large docks, while Tinker's contractors work to defence-supply rules. Small businesses along I-35 and in Bricktown rely on pickup. Storm warnings can close roads, so build in a day of slack.",
+    h: "Distribution and defense",
+    p: "Oklahoma City's big distributors, including Amazon, UPS and Hobby Lobby, run large docks, while Tinker's contractors work to defense-supply rules. Small businesses along I-35 and in Bricktown rely on pickup. Storm warnings can close roads, so build in a day of slack.",
     q: "Is Moore part of the Oklahoma City routes?",
     a: "Yes, it is about 10 miles south on I-35.",
   },

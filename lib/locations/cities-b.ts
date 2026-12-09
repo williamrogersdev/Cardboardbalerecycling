@@ -6,7 +6,7 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Philadelphia: Tioga marine terminal, Navy Yard and I-95 corridor warehouses.",
     intro:
-      "Philadelphia mixes rowhouse neighbourhoods with a working port and heavy industry along the Delaware. Cardboard comes from the river wards as much as from Center City.",
+      "Philadelphia mixes rowhouse neighborhoods with a working port and heavy industry along the Delaware. Cardboard comes from the river wards as much as from Center City.",
     sections: [
       {
         h: "Port and riverfront",
@@ -166,7 +166,7 @@ export const citiesB: Record<string, LocationContent> = {
     sections: [
       {
         h: "Garden City and Pooler",
-        p: "The Garden City Terminal sits just northwest of downtown. Pooler, Bloomingdale and Rincon, west and north along I-16 and I-95, hold huge import distribution centres.",
+        p: "The Garden City Terminal sits just northwest of downtown. Pooler, Bloomingdale and Rincon, west and north along I-16 and I-95, hold huge import distribution centers.",
       },
       {
         h: "Pallets and export rules",
@@ -188,7 +188,7 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Charlotte: I-85 and I-77 warehouses, bank-city offices and regional rail freight.",
     intro:
-      "Charlotte is a financial centre with a large logistics sector underneath. Warehouses in the I-85, I-77 and I-485 corridors produce most of its baled cardboard.",
+      "Charlotte is a financial center with a large logistics sector underneath. Warehouses in the I-85, I-77 and I-485 corridors produce most of its baled cardboard.",
     sections: [
       {
         h: "Distribution corridors",
@@ -240,7 +240,7 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Newark: Port Newark-Elizabeth, the Ironbound, airport-area warehouses and NJ Turnpike freight.",
     intro:
-      "Newark is the freight engine of the New York region. Port Newark, the airport and the Turnpike put it at the centre of the East Coast's logistics.",
+      "Newark is the freight engine of the New York region. Port Newark, the airport and the Turnpike put it at the center of the East Coast's logistics.",
     sections: [
       {
         h: "Port and airport warehouses",
@@ -296,7 +296,7 @@ export const citiesB: Record<string, LocationContent> = {
     sections: [
       {
         h: "Warehouses and fabs",
-        p: "Large distribution centres sit in Goodyear, Tolleson and along I-10 west of the city. Chandler and Tempe host semiconductor and electronics plants whose supply chains ship in cartons.",
+        p: "Large distribution centers sit in Goodyear, Tolleson and along I-10 west of the city. Chandler and Tempe host semiconductor and electronics plants whose supply chains ship in cartons.",
       },
       {
         h: "Heat and monsoons",
@@ -378,7 +378,7 @@ export const citiesB: Record<string, LocationContent> = {
       },
       {
         h: "Crossing the state line",
-        p: "Southaven and Olive Branch in Mississippi's DeSoto County hold some of the largest distribution centres in the region.",
+        p: "Southaven and Olive Branch in Mississippi's DeSoto County hold some of the largest distribution centers in the region.",
       },
       {
         h: "Humid summers",
@@ -396,7 +396,7 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Indianapolis: FedEx hub, I-465 ring warehouses, Plainfield and Whitestown distribution.",
     intro:
-      "Indianapolis sits at the centre of a spoked interstate system with an I-465 ring around the city. That makes it a favourite for regional distribution.",
+      "Indianapolis sits at the center of a spoked interstate system with an I-465 ring around the city. That makes it a favorite for regional distribution.",
     sections: [
       {
         h: "Plainfield, Whitestown and the ring",
@@ -482,7 +482,7 @@ export const citiesB: Record<string, LocationContent> = {
       },
       {
         h: "Rowhouse streets",
-        p: "City-centre restaurants and shops sit on narrow streets with limited truck access.",
+        p: "City-center restaurants and shops sit on narrow streets with limited truck access.",
       },
       {
         h: "Washington overlap",
@@ -526,7 +526,7 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Denver: Commerce City and I-70 distribution, breweries, the airport and mountain-pass logistics.",
     intro:
-      "Denver is the distribution centre of the Rocky Mountain West. Warehouses along I-70 and I-25 supply Colorado, Wyoming and Utah.",
+      "Denver is the distribution center of the Rocky Mountain West. Warehouses along I-70 and I-25 supply Colorado, Wyoming and Utah.",
     sections: [
       {
         h: "Commerce City and the I-70 corridor",
@@ -552,10 +552,10 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Minneapolis: corporate headquarters, food manufacturers, I-94 and I-35W distribution and subzero storage.",
     intro:
-      "Minneapolis hosts major retailers and food companies. Their suppliers and distribution centres run on corrugated.",
+      "Minneapolis hosts major retailers and food companies. Their suppliers and distribution centers run on corrugated.",
     sections: [
       {
-        h: "Corporate neighbours",
+        h: "Corporate neighbors",
         p: "Target, General Mills and other national companies are based in the metro, and their vendors move cartons through the I-94 and I-494 belts.",
       },
       {
@@ -578,7 +578,7 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Portland, Oregon: Swan Island and Terminal 6 freight, Hillsboro tech and I-5 and I-84 routing.",
     intro:
-      "Portland's cardboard comes from the harbour, tech manufacturing in Hillsboro and a lively food and drink sector.",
+      "Portland's cardboard comes from the harbor, tech manufacturing in Hillsboro and a lively food and drink sector.",
     sections: [
       {
         h: "River freight",
@@ -604,11 +604,11 @@ export const citiesB: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Salt Lake City: inland port, I-15 and I-80 warehouses, and winter canyon routes.",
     intro:
-      "Salt Lake City is the logistics centre of the Intermountain West. Interstates and rail meet in the valley, and a state inland port authority promotes freight there.",
+      "Salt Lake City is the logistics center of the Intermountain West. Interstates and rail meet in the valley, and a state inland port authority promotes freight there.",
     sections: [
       {
         h: "The valley's warehouses",
-        p: "Northwest of downtown, near the airport and I-80, the Utah Inland Port area has a growing set of distribution centres.",
+        p: "Northwest of downtown, near the airport and I-80, the Utah Inland Port area has a growing set of distribution centers.",
       },
       {
         h: "Retail and recreation",
@@ -660,7 +660,7 @@ export const citiesB: Record<string, LocationContent> = {
     sections: [
       {
         h: "The UPS effect",
-        p: "UPS Worldport has pulled logistics, fulfilment and parcel-dependent firms into the city. The airport area stays busy at night.",
+        p: "UPS Worldport has pulled logistics, fulfillment and parcel-dependent firms into the city. The airport area stays busy at night.",
       },
       {
         h: "Bourbon and industry",

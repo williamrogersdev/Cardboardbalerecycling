@@ -10,7 +10,7 @@ export const citiesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "The industrial center east of town",
-        p: "The Tahoe-Reno Industrial Center in Storey County, about 15 miles east of Sparks off I-80, is one of the largest industrial parks in the country by area. Distribution centres and a major battery factory operate there, and the supplier trucks arriving every day leave cartons behind. Sparks, Fernley and the Reno-Stead area add more warehouses.",
+        p: "The Tahoe-Reno Industrial Center in Storey County, about 15 miles east of Sparks off I-80, is one of the largest industrial parks in the country by area. Distribution centers and a major battery factory operate there, and the supplier trucks arriving every day leave cartons behind. Sparks, Fernley and the Reno-Stead area add more warehouses.",
       },
       {
         h: "I-80, US-395 and the long hauls",
@@ -48,7 +48,7 @@ export const citiesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Counties and suburbs",
-        p: "The metro covers Hinds, Madison and Rankin counties, including Flowood, Pearl, Brandon, Byram, Ridgeland and Clinton. Warehouses cluster along I-20 east and west of the city and on I-55 south toward Byram. State agencies and the medical centre are large but low-volume users compared with those docks.",
+        p: "The metro covers Hinds, Madison and Rankin counties, including Flowood, Pearl, Brandon, Byram, Ridgeland and Clinton. Warehouses cluster along I-20 east and west of the city and on I-55 south toward Byram. State agencies and the medical center are large but low-volume users compared with those docks.",
       },
       {
         h: "Autos and poultry",
@@ -80,13 +80,13 @@ export const citiesC: Record<string, LocationContent> = {
   },
   "arizona/tucson": {
     meta:
-      "Cardboard bale pickup and OCC sales in Tucson: Pima County, aerospace and defence suppliers, I-10 and I-19 and Nogales produce freight.",
+      "Cardboard bale pickup and OCC sales in Tucson: Pima County, aerospace and defense suppliers, I-10 and I-19 and Nogales produce freight.",
     intro:
       "Tucson sits in the Sonoran Desert about 115 miles southeast of Phoenix and 65 miles from the border at Nogales. Aerospace, the university, healthcare and cross-border trade shape its cardboard.",
     sections: [
       {
         h: "Aerospace and the university",
-        p: "Raytheon's missile operations near the airport and Davis-Monthan Air Force Base support a chain of defence suppliers that ship parts in cartons. The University of Arizona and its hospital system add steady institutional flows from loading docks on campus and in the medical district.",
+        p: "Raytheon's missile operations near the airport and Davis-Monthan Air Force Base support a chain of defense suppliers that ship parts in cartons. The University of Arizona and its hospital system add steady institutional flows from loading docks on campus and in the medical district.",
       },
       {
         h: "I-19 and the border",
@@ -98,7 +98,7 @@ export const citiesC: Record<string, LocationContent> = {
       },
       {
         h: "Sizing the service",
-        p: "Downtown and Fourth Avenue restaurants, shops on Broadway and the shopping centres on the north side produce flattened cardboard best collected on a route. Industrial parks along the airport and in Marana are better suited to bale quotes.",
+        p: "Downtown and Fourth Avenue restaurants, shops on Broadway and the shopping centers on the north side produce flattened cardboard best collected on a route. Industrial parks along the airport and in Marana are better suited to bale quotes.",
       },
     ],
     faq: [
@@ -124,11 +124,11 @@ export const citiesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Oak Ridge and the university",
-        p: "Oak Ridge lies about 25 miles northwest, with national-laboratory and nuclear-industry suppliers that ship equipment and components. The University of Tennessee and its medical centre are large users inside the city. The Tennessee Valley Authority is headquartered downtown, and Pilot Flying J is a major local company.",
+        p: "Oak Ridge lies about 25 miles northwest, with national-laboratory and nuclear-industry suppliers that ship equipment and components. The University of Tennessee and its medical center are large users inside the city. The Tennessee Valley Authority is headquartered downtown, and Pilot Flying J is a major local company.",
       },
       {
         h: "Alcoa, Maryville and Sevierville",
-        p: "Aluminium plants in Alcoa and manufacturers in Maryville use boxed supplies, while Sevierville, Pigeon Forge and Gatlinburg, 30 to 40 miles southeast, host hotels, restaurants and attractions whose volume rises in summer and October. Those towns reach Knoxville on US-441 and I-40.",
+        p: "Aluminum plants in Alcoa and manufacturers in Maryville use boxed supplies, while Sevierville, Pigeon Forge and Gatlinburg, 30 to 40 miles southeast, host hotels, restaurants and attractions whose volume rises in summer and October. Those towns reach Knoxville on US-441 and I-40.",
       },
       {
         h: "Interstate position",
@@ -158,11 +158,11 @@ export const citiesC: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Little Rock: Pulaski County, the Port of Little Rock, North Little Rock rail and I-30, I-40 and I-430 freight.",
     intro:
-      "Little Rock is the centre of Arkansas, where I-30 and I-40 meet along the Arkansas River. Distribution, rail, an air-cargo and aircraft-completion presence, and state government shape its cardboard.",
+      "Little Rock is the center of Arkansas, where I-30 and I-40 meet along the Arkansas River. Distribution, rail, an air-cargo and aircraft-completion presence, and state government shape its cardboard.",
     sections: [
       {
         h: "River, rail and the airport",
-        p: "The Port of Little Rock on the Arkansas River handles barge cargo and hosts industrial tenants. Union Pacific has a major yard across the river in North Little Rock. At the airport, an aircraft-completion centre run by Dassault Falcon Jet fits out business jets, and its parts arrive in protective packaging.",
+        p: "The Port of Little Rock on the Arkansas River handles barge cargo and hosts industrial tenants. Union Pacific has a major yard across the river in North Little Rock. At the airport, an aircraft-completion center run by Dassault Falcon Jet fits out business jets, and its parts arrive in protective packaging.",
       },
       {
         h: "Retail and government",
@@ -204,7 +204,7 @@ export const citiesC: Record<string, LocationContent> = {
       },
       {
         h: "Small manufacturers",
-        p: "About four out of five manufacturers in the region have fewer than 250 employees. These plants fill a trailer every week or two, which suits scheduled pickup, or a baler shared between neighbouring tenants in an industrial park.",
+        p: "About four out of five manufacturers in the region have fewer than 250 employees. These plants fill a trailer every week or two, which suits scheduled pickup, or a baler shared between neighboring tenants in an industrial park.",
       },
       {
         h: "Orchards and the Fruit Ridge",
@@ -238,7 +238,7 @@ export const citiesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "The Port of Catoosa",
-        p: "The Tulsa Port of Catoosa, northeast of the city, is an inland river port on the Arkansas River navigation system with barge access to the Gulf. Its industrial park has tenants that move bulk goods, steel, fertiliser and packaged freight, and the surrounding warehouses on I-44 are common sources of cardboard.",
+        p: "The Tulsa Port of Catoosa, northeast of the city, is an inland river port on the Arkansas River navigation system with barge access to the Gulf. Its industrial park has tenants that move bulk goods, steel, fertilizer and packaged freight, and the surrounding warehouses on I-44 are common sources of cardboard.",
       },
       {
         h: "Aerospace and energy",
@@ -272,7 +272,7 @@ export const citiesC: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Hartford: Hartford County, aerospace suppliers, insurance offices and I-84 and I-91 routes, under Connecticut's recycling mandate.",
     intro:
-      "Hartford is the capital of Connecticut and a centre for insurance and aerospace. Connecticut's mandatory recycling rules include corrugated cardboard, so businesses here need a dependable collector.",
+      "Hartford is the capital of Connecticut and a center for insurance and aerospace. Connecticut's mandatory recycling rules include corrugated cardboard, so businesses here need a dependable collector.",
     sections: [
       {
         h: "Aerospace and precision manufacturing",
@@ -348,18 +348,18 @@ export const citiesC: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Tacoma: Pierce County, the Port of Tacoma, Fife and Puyallup warehouses and I-5 freight.",
     intro:
-      "Tacoma is Seattle's port-city neighbour, about 35 miles south on I-5. The Port of Tacoma, part of the Northwest Seaport Alliance, and the warehouses around it set its cardboard pattern.",
+      "Tacoma is Seattle's port-city neighbor, about 35 miles south on I-5. The Port of Tacoma, part of the Northwest Seaport Alliance, and the warehouses around it set its cardboard pattern.",
     sections: [
       {
         h: "Port and tideflats",
-        p: "The tideflats along Commencement Bay hold container terminals, cold storage and industrial yards. Fife and Puyallup, just inland, are crowded with distribution centres that unload boxed imports from the port.",
+        p: "The tideflats along Commencement Bay hold container terminals, cold storage and industrial yards. Fife and Puyallup, just inland, are crowded with distribution centers that unload boxed imports from the port.",
       },
       {
         h: "Military and regional employers",
         p: "Joint Base Lewis-McChord, south of the city, is one of the biggest military installations in the country, and its contractors and commissary supply chains generate regular loads. Pierce County also has food makers and metal fabricators.",
       },
       {
-        h: "Roads and neighbours",
+        h: "Roads and neighbors",
         p: "I-5, SR-16 toward Gig Harbor and Bremerton, SR-167 toward Sumner and Auburn, and SR-512 serve the county. Olympia is about 30 miles south. Seattle is close enough that the same yards often serve both cities.",
       },
       {
@@ -394,7 +394,7 @@ export const citiesC: Record<string, LocationContent> = {
       },
       {
         h: "Food and headquarters",
-        p: "Koch Industries and Cargill's meat-solutions business are both headquartered in Wichita, and meat and grain companies generate boxed product and supply shipments. Hospitals and retail centres on the east side add steady weekly flows.",
+        p: "Koch Industries and Cargill's meat-solutions business are both headquartered in Wichita, and meat and grain companies generate boxed product and supply shipments. Hospitals and retail centers on the east side add steady weekly flows.",
       },
       {
         h: "Routes and distances",
@@ -428,7 +428,7 @@ export const citiesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Military and healthcare",
-        p: "Fort Gordon, the large Army installation west of the city, has a cyber and signals mission and its contractors send supplies through local docks. Augusta University's medical centre and other hospitals are among the city's biggest institutions.",
+        p: "Fort Gordon, the large Army installation west of the city, has a cyber and signals mission and its contractors send supplies through local docks. Augusta University's medical center and other hospitals are among the city's biggest institutions.",
       },
       {
         h: "Masters week",
@@ -470,7 +470,7 @@ export const citiesC: Record<string, LocationContent> = {
       },
       {
         h: "Employers",
-        p: "The University of Vermont and its medical centre are the biggest institutions. A large semiconductor plant at Essex Junction and a cluster of food and beverage makers, including brewers and Ben & Jerry's in South Burlington, use many cartons. Retail around Williston and Colchester adds the rest.",
+        p: "The University of Vermont and its medical center are the biggest institutions. A large semiconductor plant at Essex Junction and a cluster of food and beverage makers, including brewers and Ben & Jerry's in South Burlington, use many cartons. Retail around Williston and Colchester adds the rest.",
       },
       {
         h: "Roads and borders",
@@ -504,11 +504,11 @@ export const citiesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Employers",
-        p: "Eastman Kodak, Xerox and Bausch & Lomb built the city's reputation in imaging and optics, and Wegmans is headquartered here. Their suppliers and warehouses, along with the University of Rochester's medical centre, are the larger users.",
+        p: "Eastman Kodak, Xerox and Bausch & Lomb built the city's reputation in imaging and optics, and Wegmans is headquartered here. Their suppliers and warehouses, along with the University of Rochester's medical center, are the larger users.",
       },
       {
         h: "Farms and food",
-        p: "Monroe and neighbouring Wayne, Ontario and Genesee counties have fruit and vegetable processors, dairy and wineries from the Finger Lakes. Cartons peak in harvest season.",
+        p: "Monroe and neighboring Wayne, Ontario and Genesee counties have fruit and vegetable processors, dairy and wineries from the Finger Lakes. Cartons peak in harvest season.",
       },
       {
         h: "Routes",
@@ -553,7 +553,7 @@ export const citiesC: Record<string, LocationContent> = {
         p: "Hurricane season runs from June to November. Bales left outdoors in summer rain soak quickly. Store them under cover and on pallets, and expect the yard to reschedule when a storm approaches.",
       },
       {
-        h: "Neighbours",
+        h: "Neighbors",
         p: "Pensacola is about 60 miles east, Gulfport about 65 miles west and New Orleans about 145 miles west on I-10. Baldwin County's Daphne and Fairhope, across the bay, are part of the same market.",
       },
     ],
@@ -618,7 +618,7 @@ export const citiesC: Record<string, LocationContent> = {
     sections: [
       {
         h: "Eugene and Springfield",
-        p: "Eugene and Springfield together make up the Lane County metro. The University of Oregon and healthcare employers are among the biggest institutions, and the downtown, the Whiteaker neighbourhood and the 5th Street Market area have restaurants and breweries that discard flattened cartons daily.",
+        p: "Eugene and Springfield together make up the Lane County metro. The University of Oregon and healthcare employers are among the biggest institutions, and the downtown, the Whiteaker neighborhood and the 5th Street Market area have restaurants and breweries that discard flattened cartons daily.",
       },
       {
         h: "Wood, food and farms",

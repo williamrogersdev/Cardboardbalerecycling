@@ -26,7 +26,7 @@ export const stateExtras: Record<string, { h: string; p: string }> = {
   },
   connecticut: {
     h: "Smaller sites and town rules",
-    p: "A lot of Connecticut businesses sit in older buildings in town centres, with limited yard space and local rules about when trucks may collect. If a municipal hauler already takes your cardboard under the state mandate, a bale buyer is mostly relevant once you make a regular trailer load. Send your volume and we will say which side you fall on.",
+    p: "A lot of Connecticut businesses sit in older buildings in town centers, with limited yard space and local rules about when trucks may collect. If a municipal hauler already takes your cardboard under the state mandate, a bale buyer is mostly relevant once you make a regular trailer load. Send your volume and we will say which side you fall on.",
   },
   delaware: {
     h: "Mixed loads across the line",
@@ -34,7 +34,7 @@ export const stateExtras: Record<string, { h: string; p: string }> = {
   },
   florida: {
     h: "Choosing between pickup and baling",
-    p: "Resorts and restaurants in Florida usually do better with scheduled pickup of flattened cardboard, because space is tight and humidity ruins stored bales. Distribution centres and packers filling trailers each week are the ones for whom a baler pays. Give us your weekly volume and whether you have a covered dock, and we will point your request the right way.",
+    p: "Resorts and restaurants in Florida usually do better with scheduled pickup of flattened cardboard, because space is tight and humidity ruins stored bales. Distribution centers and packers filling trailers each week are the ones for whom a baler pays. Give us your weekly volume and whether you have a covered dock, and we will point your request the right way.",
   },
   georgia: {
     h: "Pallets and cardboard together",
@@ -102,7 +102,7 @@ export const stateExtras: Record<string, { h: string; p: string }> = {
   },
   montana: {
     h: "Making a full load",
-    p: "A Montana trailer can take a day or more to reach a mill, so yards want a full load. Small shops can sometimes combine with neighbours or hold bales until a truck is already passing. If you can store a month of cardboard, say so; that makes a pickup more likely.",
+    p: "A Montana trailer can take a day or more to reach a mill, so yards want a full load. Small shops can sometimes combine with neighbors or hold bales until a truck is already passing. If you can store a month of cardboard, say so; that makes a pickup more likely.",
   },
   nebraska: {
     h: "Packers and grain handlers",
@@ -138,7 +138,7 @@ export const stateExtras: Record<string, { h: string; p: string }> = {
   },
   ohio: {
     h: "Warehouses, hospitals and plants",
-    p: "Ohio has everything from e-commerce fulfilment centres to hospital supply rooms to steel-service plants. Each produces a different kind of cardboard and wants a different pickup. Tell us what you receive and ship, how often a truck would come, and whether you have a baler or want one.",
+    p: "Ohio has everything from e-commerce fulfillment centers to hospital supply rooms to steel-service plants. Each produces a different kind of cardboard and wants a different pickup. Tell us what you receive and ship, how often a truck would come, and whether you have a baler or want one.",
   },
   oklahoma: {
     h: "Storms and loading",

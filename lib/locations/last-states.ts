@@ -41,7 +41,7 @@ export const stateLast: Record<
   },
   florida: {
     h: "A state of four route areas",
-    p: "South Florida's routes run from Miami through Fort Lauderdale to Palm Beach. Central Florida centres on Orlando and I-4. The Gulf coast pivots on Tampa Bay, and Northeast Florida on Jacksonville. Requests from the Panhandle and the Keys are handled case by case, depending on volume and distance.",
+    p: "South Florida's routes run from Miami through Fort Lauderdale to Palm Beach. Central Florida centers on Orlando and I-4. The Gulf coast pivots on Tampa Bay, and Northeast Florida on Jacksonville. Requests from the Panhandle and the Keys are handled case by case, depending on volume and distance.",
     q: "Do citrus and produce packers qualify?",
     a: "Clean, dry corrugated does. Waxed and wet-strength boxes should be set apart.",
   },
@@ -97,7 +97,7 @@ export const stateLast: Record<
   },
   michigan: {
     h: "Detroit, Grand Rapids and Warren",
-    p: "Detroit is the border and automotive centre. Warren lies north of it in Macomb County and shares its supplier base. Grand Rapids, about 155 miles west, is a separate market built on furniture, food and light manufacturing. Lansing, Flint and Ann Arbor are served from whichever side is closer.",
+    p: "Detroit is the border and automotive center. Warren lies north of it in Macomb County and shares its supplier base. Grand Rapids, about 155 miles west, is a separate market built on furniture, food and light manufacturing. Lansing, Flint and Ann Arbor are served from whichever side is closer.",
     q: "Do you serve Flint and Lansing?",
     a: "Yes, depending on volume and distance from the Detroit or Grand Rapids routes.",
   },
@@ -151,7 +151,7 @@ export const stateLast: Record<
   },
   "north-dakota": {
     q: "Does Fargo get its own route?",
-    a: "Fargo and neighbouring Moorhead, Minnesota, are usually served together.",
+    a: "Fargo and neighboring Moorhead, Minnesota, are usually served together.",
   },
   ohio: {
     q: "Which Ohio cities have pages?",

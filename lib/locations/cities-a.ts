@@ -114,7 +114,7 @@ export const citiesA: Record<string, LocationContent> = {
     sections: [
       {
         h: "Port and ship channel",
-        p: "Port Houston's terminals at Barbours Cut and Bayport feed distribution centres around Baytown, Pasadena and La Porte. Petrochemical plants along the channel ship in bags and drums, and buy supplies in cartons.",
+        p: "Port Houston's terminals at Barbours Cut and Bayport feed distribution centers around Baytown, Pasadena and La Porte. Petrochemical plants along the channel ship in bags and drums, and buy supplies in cartons.",
       },
       {
         h: "Humidity, rain and storm season",
@@ -179,7 +179,7 @@ export const citiesA: Record<string, LocationContent> = {
     ],
     faq: [
       {
-        q: "Can a festival organiser arrange a one-off pickup?",
+        q: "Can a festival organizer arrange a one-off pickup?",
         a: "Yes. Give dates, the site and approximate volume.",
       },
     ],
@@ -270,7 +270,7 @@ export const citiesA: Record<string, LocationContent> = {
     sections: [
       {
         h: "Port and phosphate country",
-        p: "Port Tampa Bay handles bulk cargo, containers and cruise ships. Distribution centres in Brandon and Riverview, east of the city, serve the I-4 and I-75 corridors.",
+        p: "Port Tampa Bay handles bulk cargo, containers and cruise ships. Distribution centers in Brandon and Riverview, east of the city, serve the I-4 and I-75 corridors.",
       },
       {
         h: "Strawberries and produce",
