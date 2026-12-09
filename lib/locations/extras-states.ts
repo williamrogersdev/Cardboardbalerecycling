@@ -10,7 +10,7 @@ export const stateExtras: Record<string, { h: string; p: string }> = {
   },
   arizona: {
     h: "Seasonal swings to plan for",
-    p: "Produce repacking around Nogales peaks from roughly November through April, and Phoenix retail volume climbs again before the winter holidays. Summer is slower for produce but hot for equipment. Tell us your busiest months so a yard can size a container or a pickup schedule to your pattern instead of to an average.",
+    p: "Produce repacking around Nogales is heaviest in the cooler months, and Phoenix retail volume climbs again before the winter holidays. Summer is slower for produce but hot for equipment. Tell us your busiest months so a yard can size a container or a pickup schedule to your pattern instead of to an average.",
   },
   arkansas: {
     h: "Supplier sites and small plants",

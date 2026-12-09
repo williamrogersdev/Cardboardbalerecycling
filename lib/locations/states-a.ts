@@ -70,7 +70,7 @@ export const statesA: Record<string, LocationContent> = {
     sections: [
       {
         h: "Produce, distribution and the border",
-        p: "From late fall through spring, much of the fresh vegetable supply for North America crosses at Nogales, then is repacked and shipped from Santa Cruz County warehouses. That repacking produces a large amount of cardboard, and it is seasonal. Phoenix and Tucson add steady cardboard from retail, e-commerce fulfilment and food distributors.",
+        p: "In winter, Nogales is a major crossing for Mexican fresh produce, and some of it is repacked and shipped from Santa Cruz County warehouses. That repacking produces a large amount of cardboard, and it is seasonal. Phoenix and Tucson add steady cardboard from retail, e-commerce fulfilment and food distributors.",
       },
       {
         h: "Heat is a handling issue",

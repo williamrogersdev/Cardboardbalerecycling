@@ -4,28 +4,48 @@ import { statesB } from "./states-b";
 import { statesC } from "./states-c";
 import { citiesA } from "./cities-a";
 import { citiesB } from "./cities-b";
+import { citiesC } from "./cities-c";
+import { cityLast } from "./last-cities";
+import { stateLast } from "./last-states";
+import { cityTail } from "./tail-cities";
 import { stateExtras } from "./extras-states";
 import { cityExtras } from "./extras-cities";
+import { stateMore } from "./more-states";
+import { cityMore } from "./more-cities";
 
 export type { LocationContent } from "./types";
 
 function withExtras(
   base: Record<string, LocationContent>,
-  extras: Record<string, { h: string; p: string }>
+  extras: Record<string, { h: string; p: string }>,
+  more: Record<string, { h: string; p: string }>,
+  last: Record<string, { h?: string; p?: string; q: string; a: string }>
 ): Record<string, LocationContent> {
   return Object.fromEntries(
     Object.entries(base).map(([key, value]) => [
       key,
-      extras[key]
-        ? { ...value, sections: [...value.sections, extras[key]] }
-        : value,
+      {
+        ...value,
+        sections: [
+          ...value.sections,
+          ...(more[key] ? [more[key]] : []),
+          ...(extras[key] ? [extras[key]] : []),
+          ...(cityTail[key] ? [cityTail[key]] : []),
+          ...(last[key]?.h && last[key]?.p
+            ? [{ h: last[key].h as string, p: last[key].p as string }]
+            : []),
+        ],
+        faq: last[key]
+          ? [...value.faq, { q: last[key].q, a: last[key].a }]
+          : value.faq,
+      },
     ])
   );
 }
 
-const states = withExtras({ ...statesA, ...statesB, ...statesC }, stateExtras);
+const states = withExtras({ ...statesA, ...statesB, ...statesC }, stateExtras, stateMore, stateLast);
 
-const cities = withExtras({ ...citiesA, ...citiesB }, cityExtras);
+const cities = withExtras({ ...citiesA, ...citiesB, ...citiesC }, cityExtras, cityMore, cityLast);
 
 export const stateAbbreviations: Record<string, string> = {
   Alabama: "AL", Alaska: "AK", Arizona: "AZ", Arkansas: "AR", California: "CA",

@@ -140,7 +140,7 @@ export const citiesA: Record<string, LocationContent> = {
     sections: [
       {
         h: "Three warehouse belts",
-        p: "Southern Dallas, near the Dallas Logistics Hub off I-45, has big-box distribution. The airport area around DFW handles air cargo. North of Fort Worth, Alliance is a global logistics hub on I-35W.",
+        p: "Southern Dallas, in the Dallas Logistics Hub area, has big-box distribution. The airport area around DFW handles air cargo. North of Fort Worth, Alliance is a global logistics hub on I-35W.",
       },
       {
         h: "Heat and hail",
@@ -166,7 +166,7 @@ export const citiesA: Record<string, LocationContent> = {
     sections: [
       {
         h: "Factories and fabs",
-        p: "Large manufacturing plants east and southeast of the city, including a major electric-vehicle factory at Del Valle and chip facilities near Taylor, use heavy freight. Supplier sites in the area generate steady bale volume.",
+        p: "Large manufacturing plants east and southeast of the city, including a major electric-vehicle factory at Del Valle and a large chip-plant project near Taylor, use heavy freight. Supplier sites in the area generate steady bale volume.",
       },
       {
         h: "Events",

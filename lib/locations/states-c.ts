@@ -246,7 +246,7 @@ export const statesC: Record<string, LocationContent> = {
     meta:
       "Cardboard bale pickup and OCC sales in Rhode Island: Providence, Warwick and Cranston, with mandatory business recycling.",
     intro:
-      "Rhode Island is compact, and its mandatory recycling law for businesses covers corrugated cardboard, so most commercial sites already separate it.",
+      "Rhode Island is compact, and a state regulation requires businesses to separate corrugated cardboard from their trash, so most commercial sites already do.",
     sections: [
       {
         h: "A small state with a central landfill",
@@ -264,7 +264,7 @@ export const statesC: Record<string, LocationContent> = {
     faq: [
       {
         q: "Is recycling cardboard mandatory for businesses?",
-        a: "Rhode Island law requires it. Confirm the details with RIRRC.",
+        a: "A state DEM regulation requires businesses to separate clean, dry corrugated cardboard from their trash. Confirm the details with DEM or RIRRC.",
       },
       {
         q: "Does a one-person shop count?",

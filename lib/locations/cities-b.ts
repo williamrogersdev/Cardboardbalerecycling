@@ -452,7 +452,7 @@ export const citiesB: Record<string, LocationContent> = {
     sections: [
       {
         h: "Rail and automotive",
-        p: "Several Class I railroads meet here. Ford builds trucks at Claycomo, north of the river, and a GM plant sits at Fairfax.",
+        p: "Several Class I railroads meet here. Ford builds the F-150 at Claycomo, north of the river, and GM's Fairfax plant is across the state line in Kansas City, Kansas.",
       },
       {
         h: "Two states, one metro",
