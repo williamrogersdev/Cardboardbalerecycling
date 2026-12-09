@@ -11,6 +11,9 @@ import {
   Handshake,
 } from "lucide-react";
 import { serviceAreas } from "@/lib/data";
+import { placeSlug } from "@/lib/utils";
+import { getCityContent, stateAbbreviations } from "@/lib/locations";
+import { LocationBody } from "@/components/locations/location-body";
 import { OrganizationJsonLd, BreadcrumbJsonLd } from "@/components/seo/json-ld";
 
 interface CityPageProps {
@@ -20,9 +23,7 @@ interface CityPageProps {
   }>;
 }
 
-function slugOf(name: string): string {
-  return name.toLowerCase().replace(/\s+/g, "-");
-}
+const slugOf = placeSlug;
 
 function findPlace(stateSlug: string, citySlug: string) {
   const area = serviceAreas.find((a) => slugOf(a.state) === stateSlug);
@@ -49,9 +50,14 @@ export async function generateMetadata({
   if (!place) return {};
   const { stateName, cityName } = place;
 
+  const abbr = stateAbbreviations[stateName] ?? stateName;
+  const content = getCityContent(state, city);
+
   return {
-    title: `${cityName}, ${stateName} Cardboard Bale Recycling - Pickup Quotes`,
-    description: `Commercial cardboard bale pickup, OCC bale buyback, loose cardboard recycling, and baler rental in ${cityName}, ${stateName}. Request a free quote.`,
+    title: { absolute: `Cardboard Bale Recycling in ${cityName}, ${abbr}` },
+    description:
+      content?.meta ??
+      `Commercial cardboard bale pickup, OCC bale buyback and baler rental in ${cityName}, ${stateName}. Request a free quote.`,
     keywords: [
       `${cityName} cardboard recycling`,
       `cardboard bale pickup ${cityName}`,
@@ -71,6 +77,40 @@ export default async function CityPage({ params }: CityPageProps) {
   }
 
   const { stateName, cityName } = place;
+  const content = getCityContent(state, city);
+
+  if (content) {
+    const abbr = stateAbbreviations[stateName] ?? stateName;
+    const others =
+      serviceAreas
+        .find((a) => slugOf(a.state) === state)
+        ?.cities.filter((c) => c !== cityName) ?? [];
+    return (
+      <>
+        <OrganizationJsonLd city={cityName} state={stateName} />
+        <BreadcrumbJsonLd
+          items={[
+            { name: "Home", url: "https://www.cardboardbalerecycling.com" },
+            { name: "Service Areas", url: "https://www.cardboardbalerecycling.com/service-areas" },
+            { name: stateName, url: `https://www.cardboardbalerecycling.com/${state}` },
+            { name: cityName, url: `https://www.cardboardbalerecycling.com/${state}/${city}` },
+          ]}
+        />
+        <LocationBody
+          label={`${cityName}, ${abbr}`}
+          title={`Cardboard bale recycling in ${cityName}, ${abbr}`}
+          content={content}
+          links={{
+            heading: `More in ${stateName}`,
+            items: [
+              { href: `/${state}`, text: `${stateName} overview` },
+              ...others.map((c) => ({ href: `/${state}/${slugOf(c)}`, text: c })),
+            ],
+          }}
+        />
+      </>
+    );
+  }
 
   const serviceFeatures = [
     {
