@@ -256,6 +256,8 @@ export async function POST(request: Request) {
     "X-1DB-Contract": "2",
   };
   const ip = clientIp(request);
+  const proof = request.headers.get('X-1DB-Turnstile');
+  if (proof && proof.length <= 2048) headers['X-1DB-Turnstile'] = proof;
   if (ip) headers["X-1DB-Client-IP"] = ip;
   const userAgent = request.headers.get("user-agent");
   if (userAgent) headers["X-1DB-Client-UA"] = userAgent;
