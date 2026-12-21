@@ -2,6 +2,7 @@
 // this site's own /api/leads (which holds the 1DB key on the server). The
 // route renames the attribution keys below to 1DB's own names.
 
+import { postQuote } from './quote-check';
 import { captureLeadSubmitted, posthogDistinctId } from "./lead-analytics";
 
 // The form slug 1DB knows this site's leads by (the route's FORM_SLUG)
@@ -88,7 +89,7 @@ export async function sendLead(
   for (let attempt = 0; attempt < 2; attempt++) {
     if (attempt > 0) await new Promise((resolve) => setTimeout(resolve, 1000));
     try {
-      response = await fetch("/api/leads", {
+      response = await postQuote("/api/leads", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body,
