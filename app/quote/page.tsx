@@ -807,7 +807,7 @@ export default function QuotePage() {
                       <div>
                         <div className="font-medium">Quote</div>
                         <div className="text-gray-600">
-                          The partner sets the price, schedule and terms
+                          Your quote sets out the price, schedule and terms
                         </div>
                       </div>
                     </li>

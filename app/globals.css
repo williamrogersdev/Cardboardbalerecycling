@@ -68,3 +68,63 @@
     @apply shadow-lg hover:shadow-xl transition-shadow duration-300;
   }
 }
+
+/* Long-form guides */
+.guide h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.12;
+  font-weight: 700;
+}
+.guide h2 {
+  font-size: 1.6rem;
+  line-height: 1.25;
+  font-weight: 700;
+  margin: 2.75rem 0 0.75rem;
+}
+.guide h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.5rem;
+}
+.guide p {
+  margin: 1rem 0;
+  line-height: 1.75;
+}
+.guide ul,
+.guide ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+  line-height: 1.75;
+}
+.guide ul {
+  list-style: disc;
+}
+.guide ol {
+  list-style: decimal;
+}
+.guide li {
+  margin: 0.45rem 0;
+}
+.guide a:not(.btn-primary) {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.guide .scroll {
+  overflow-x: auto;
+  margin: 1.25rem 0;
+}
+.guide table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.guide th,
+.guide td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+.guide thead th {
+  border-bottom: 2px solid var(--color-primary-600);
+}

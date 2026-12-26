@@ -8,7 +8,7 @@ import { serviceOfferings } from "@/lib/data";
 import { ServiceJsonLd } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = {
-  title: "Cardboard Recycling Services - Bale Pickup, Bale Sales & Baler Rental",
+  title: { absolute: "Cardboard Bale Pickup, Baler Rental and Loose Collection" },
   description:
     "Commercial cardboard bale pickup, OCC bale buyback, loose cardboard collection, and baler rental for warehouses, retail stores, and distribution centers.",
   keywords: [
@@ -119,7 +119,7 @@ export default function ServicesPage() {
                 text: "Tell us your cardboard volume, location and what you need.",
               },
               {
-                title: "Match",
+                title: "Review",
                 text: "We review your volume, bale format, and regional routing.",
               },
               {
@@ -128,7 +128,7 @@ export default function ServicesPage() {
               },
               {
                 title: "Decide",
-                text: "You review the partner's price, schedule and terms before anything is agreed.",
+                text: "You review the price, schedule and terms before anything is agreed.",
               },
             ].map((step, index) => (
               <div key={step.title} className="text-center">

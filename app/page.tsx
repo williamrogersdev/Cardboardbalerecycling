@@ -4,6 +4,7 @@ import { HeroSection } from "@/components/ui/hero-section";
 import { ServiceCard } from "@/components/ui/service-card";
 import { FAQSection } from "@/components/ui/faq-section";
 import { ContactForm } from "@/components/ui/contact-form";
+import { guides } from "@/lib/guides";
 import { faqItems, serviceOfferings } from "@/lib/data";
 
 export default function HomePage() {
@@ -11,18 +12,37 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <HeroSection
-        subtitle="♻️ Commercial Cardboard Recycling"
-        title="Turn Your Cardboard Bales Into a Recycling Program"
-        description="Schedule cardboard bale pickup, sell clean OCC bales, arrange loose cardboard collection, or rent a baler for your facility. Request a free quote nationwide."
+        subtitle="For stores, warehouses and plants"
+        title="Bale your cardboard, book the pickup, cut the hauling bill"
+        description="Rent the right baler, sell what you make and get bales collected anywhere in the US. Already have bales? Send us the count for a price."
         primaryCta={{
           text: "Get Free Quote",
           href: "/quote",
         }}
         secondaryCta={{
-          text: "How It Works",
-          href: "/how-it-works",
+          text: "Would a Baler Pay?",
+          href: "/baler-cost",
         }}
       />
+
+      {/* Guides */}
+      <section className="section-padding bg-white">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="text-3xl font-bold text-gray-900">Start with what you throw away</h2>
+          <p className="mt-4 max-w-3xl text-lg text-gray-700">
+            A full 8-yard dumpster holds about 600 to 850 pounds of cardboard, close to one full-size bale. Count your
+            dumpsters and these guides do the rest.
+          </p>
+          <ul className="mt-8 grid gap-x-10 gap-y-6 sm:grid-cols-2">
+            {guides.map((g) => (
+              <li key={g.href} className="border-t-2 border-primary-200 pt-4">
+                <Link href={g.href} className="text-lg font-semibold text-primary-600 underline underline-offset-2">{g.name}</Link>
+                <p className="mt-1 text-gray-700">{g.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       {/* Benefits Section */}
       <section className="section-padding bg-white">

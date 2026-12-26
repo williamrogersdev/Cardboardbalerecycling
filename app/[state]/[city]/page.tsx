@@ -297,7 +297,7 @@ export default async function CityPage({ params }: CityPageProps) {
                   },
                   {
                     title: "Quote",
-                    text: "You review the partner's price, schedule and terms",
+                    text: "You review the price, schedule and terms",
                   },
                 ].map((step, index) => (
                   <div key={step.title} className="text-center">

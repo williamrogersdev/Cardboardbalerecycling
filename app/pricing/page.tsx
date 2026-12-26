@@ -1,184 +1,82 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Info, Layers, Scale, Droplets, MapPin, TrendingUp, Package } from "lucide-react";
-import { HeroSection } from "@/components/ui/hero-section";
+import { Guide } from "@/components/guide";
 import { ContactForm } from "@/components/ui/contact-form";
+import { sources } from "@/lib/balers";
 
 export const metadata: Metadata = {
-  title: "Cardboard Bale Pricing - How Quotes Are Set",
+  title: { absolute: "What Do Recyclers Pay for Cardboard Bales From a Store?" },
   description:
-    "How commercial cardboard bale pricing works: OCC grade, cleanliness, bale weight, volume, location, and recovered paper market rates.",
-  keywords: [
-    "cardboard bale pricing",
-    "OCC bale price",
-    "sell cardboard bales price",
-    "corrugated cardboard prices",
-    "cardboard recycling quote",
-  ],
+    "What a store or warehouse really gets for cardboard bales: a full-size bale is worth up to $47, small bales $11 to $19, before pickup comes off.",
   alternates: { canonical: "/pricing" },
 };
 
-const factors = [
-  {
-    title: "Grade",
-    description:
-      "Old corrugated containers (OCC) are the most common grade. Unprinted, unused corrugated and kraft offcuts are usually treated as separate, cleaner grades. Mixed paper is a different grade again.",
-    icon: Layers,
-  },
-  {
-    title: "Contamination",
-    description:
-      "Plastic film, foam, wood, metal strapping and food waste lower the value of a bale. Too much contamination can mean a bale is refused.",
-    icon: Package,
-  },
-  {
-    title: "Moisture",
-    description:
-      "Wet cardboard weighs more but is worth less. Buyers may deduct for moisture or refuse wet bales, so keep bales under cover.",
-    icon: Droplets,
-  },
-  {
-    title: "Bale Weight and Volume",
-    description:
-      "Dense, consistent bales are easier to load and transport. Buyers usually prefer enough bales to fill a load.",
-    icon: Scale,
-  },
-  {
-    title: "Location",
-    description:
-      "Distance to the nearest mill or processor affects freight costs, so bale pricing varies by region.",
-    icon: MapPin,
-  },
-  {
-    title: "Market Conditions",
-    description:
-      "Recovered paper is a traded commodity. Its price moves with demand from paper mills and export markets, so quotes change over time.",
-    icon: TrendingUp,
-  },
-];
+const PRICE = 93;
+const value = (lb: number) => `$${Math.round((lb / 2000) * PRICE)}`;
 
 export default function PricingPage() {
   return (
     <>
-      {/* Hero Section */}
-      <HeroSection
-        subtitle="💬 Pricing by Quote"
-        title="How Cardboard Bale Pricing Works"
-        description="Cardboard bale pricing is quoted based on OCC grade, cleanliness, bale weight, monthly volume, location, and current recovered paper market rates."
-        primaryCta={{
-          text: "Get a Quote",
-          href: "/quote",
-        }}
-        secondaryCta={{
-          text: "What Affects Price",
-          href: "#factors",
-        }}
-      />
-
-      {/* Pricing Factors */}
-      <section id="factors" className="section-padding bg-white">
-        <div className="container-max">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              What Affects the Price
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              These are the key factors that determine
-              preparing a quote.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {factors.map((factor) => (
-              <div
-                key={factor.title}
-                className="bg-white rounded-xl p-6 card-shadow"
-              >
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="flex items-center justify-center w-10 h-10 bg-primary-100 rounded-lg">
-                    <factor.icon className="w-5 h-5 text-primary-600" />
-                  </div>
-                  <h3 className="text-xl font-bold text-gray-900">
-                    {factor.title}
-                  </h3>
-                </div>
-                <p className="text-gray-600">{factor.description}</p>
-              </div>
-            ))}
-          </div>
+      <Guide
+        path="/pricing"
+        title="What do recyclers pay for cardboard bales?"
+        answer={
+          <p className="!m-0">
+            At the December 2026 US average of ${PRICE} a ton, a 1,000 pound bale is worth <strong>up to {value(1000)}</strong> and
+            a 240 pound store bale about {value(240)}. Pickup comes out of that, so stores with a few bales often get free
+            removal in place of cash.
+          </p>
+        }
+        sources={[sources.occ]}
+      >
+        <h2>What a stop is worth</h2>
+        <p>Multiply it out before you ask for a price. The recycler&apos;s driver, fuel and time come out of these totals.</p>
+        <div className="scroll">
+          <table>
+            <thead><tr><th scope="col">Bales in one pickup</th><th scope="col">240 lb bales</th><th scope="col">400 lb bales</th><th scope="col">1,000 lb bales</th></tr></thead>
+            <tbody>
+              {[1, 5, 10, 20, 40].map((n) => (
+                <tr key={n}><td><strong>{n}</strong></td>{[240, 400, 1000].map((lb) => <td key={lb}>{`$${Math.round(((n * lb) / 2000) * PRICE).toLocaleString("en-US")}`}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
         </div>
-      </section>
 
-      {/* How quotes work */}
-      <section className="section-padding bg-gray-50">
-        <div className="container-max">
-          <div className="max-w-4xl mx-auto">
-            <div className="bg-blue-50 border border-blue-200 rounded-lg p-6">
-              <div className="flex items-start gap-3">
-                <Info className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
-                <div>
-                  <h2 className="text-lg font-semibold text-blue-900 mb-3">
-                    How Quotes Work
-                  </h2>
-                  <ul className="space-y-2 text-blue-800 text-sm list-disc pl-5">
-                    <li>
-                      We quote pricing individually for each facility and do
-                      not buy cardboard itself.
-                    </li>
-                    <li>
-                      Your quote outlines per-ton rates, freight, and
-                      price, how bales are weighed, payment terms and the
-                      pickup schedule.
-                    </li>
-                    <li>
-                      Depending on your volume and location, we may
-                      offer to buy your bales, collect them at no charge or
-                      charge for pickup.
-                    </li>
-                    <li>
-                      Requesting a quote is free and there is no obligation to
-                      accept it.
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+        <h2>Is free pickup a fair deal?</h2>
+        <p>
+          For five small bales, yes. The load is worth about $56, and a truck costs more than that to send. For 20 full-size bales it
+          probably isn&apos;t, because that stop is worth over $900. Ask again whenever your count doubles.
+        </p>
 
-      {/* CTA Section */}
+        <h2>Where does the real saving come from?</h2>
+        <p>
+          From the dumpster you no longer fill. Dropping one cardboard haul a week often beats the bale check. The{" "}
+          <Link href="/baler-cost">baler cost calculator</Link> shows both side by side.
+        </p>
+
+        <h2>How do I get paid more?</h2>
+        <ul>
+          <li><strong>Make full bales.</strong> The stop costs the same, whatever the bales weigh.</li>
+          <li><strong>Wait for a bigger load</strong> if you have dry space.</li>
+          <li><strong>Combine branches</strong> on one route and one price.</li>
+          <li><strong>Load the truck yourself.</strong> A 15 minute stop is cheaper than an hour.</li>
+          <li><strong>Keep plastic and food out.</strong> <Link href="/how-to-bale-cardboard">See what spoils a bale</Link>.</li>
+        </ul>
+
+        <h2>Why did my price change?</h2>
+        <p>
+          Cardboard is traded like any raw material. A year earlier, in December 2025, the same bales averaged $45 to $50 a
+          ton, about half as much. Ask how often your price is reset, and what it follows.
+        </p>
+      </Guide>
+
       <section className="section-padding bg-primary-600 text-white">
-        <div className="container-max">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Get Pricing for Your Area
-              </h2>
-              <p className="text-xl text-primary-100 mb-8">
-                Tell us where you are, your monthly volume and how your
-                cardboard is stored for a fast, accurate quote.
-              </p>
-
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link
-                  href="/quote"
-                  className="bg-white text-primary-600 hover:bg-gray-100 font-semibold py-3 px-6 rounded-lg transition-colors duration-200 inline-flex items-center gap-2"
-                >
-                  Request a Quote
-                  <ArrowRight className="w-5 h-5" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="bg-white/10 backdrop-blur rounded-lg p-6">
-              <ContactForm
-                title="Request Pricing"
-                description="Tell us your location and monthly volume for a tailored OCC bale quote."
-                className="bg-transparent border border-white/20"
-              />
-            </div>
-          </div>
+        <div className="mx-auto max-w-3xl">
+          <ContactForm
+            title="Request Pricing"
+            description="Tell us your location and monthly volume for a tailored OCC bale quote."
+            className="bg-transparent border border-white/20"
+          />
         </div>
       </section>
     </>
