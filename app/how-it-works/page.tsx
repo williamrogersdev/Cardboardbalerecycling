@@ -15,7 +15,7 @@ import {
 import { HowToJsonLd } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = {
-  title: "How It Works - Cardboard Bale Recycling Requests",
+  title: { absolute: "How Cardboard Bale Pickup Works, Step by Step" },
   description:
     "How commercial cardboard bale recycling works: share your volume, review pickup and OCC pricing options, and schedule recurring or on-call service.",
   keywords: [
@@ -70,7 +70,7 @@ const processSteps = [
     id: 4,
     title: "Review the Quote",
     description:
-      "The partner prepares a quote. Prices, weighing, payment terms and schedules are set by the partner, and you decide whether to go ahead.",
+      "The quote sets out price, weighing, payment terms and schedule, and you decide whether to go ahead.",
     icon: DollarSign,
     details: [
       "Pricing by quote",

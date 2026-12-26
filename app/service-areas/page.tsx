@@ -4,7 +4,7 @@ import { MapPin, CheckCircle, Building, Calculator } from "lucide-react";
 import { serviceAreas } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Service Areas - Cardboard Bale Recycling Requests Across the US",
+  title: { absolute: "Cardboard Bale Pickup by State and City" },
   description:
     "Commercial cardboard bale recycling, OCC bale pickup, and baler rental across the United States. Browse service areas by state and city.",
   keywords: [
@@ -109,12 +109,12 @@ const coveragePoints = [
     text: "Pickup schedules, OCC bale pricing, and equipment options are tailored to your market and volume.",
   },
   {
-    title: "Partners set the terms",
+    title: "Clear terms",
     text: "Receive clear pricing, pickup frequency, and terms before committing.",
   },
   {
     title: "Remote areas",
-    text: "In rural areas, Alaska and Hawaii, freight distances can limit options. Send a request and we will pass it on.",
+    text: "In rural areas, Alaska and Hawaii, freight distances can limit options. Send a request and we will tell you what is practical.",
   },
 ];
 

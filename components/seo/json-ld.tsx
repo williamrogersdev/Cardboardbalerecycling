@@ -14,8 +14,8 @@ function JsonLdScript({ schema }: { schema: Record<string, unknown> }) {
   );
 }
 
-// Organization schema for the site. No address, phone, geo or ratings: the
-// site is a referral service, not a recycler with a location.
+// Organization schema for the site. No address, phone, geo or ratings: city and
+// state pages describe areas served, not locations.
 export function OrganizationJsonLd({
   city,
   state,
@@ -40,12 +40,6 @@ export function OrganizationJsonLd({
     url: SITE_URL,
     description: DESCRIPTION,
     areaServed,
-    address: {
-      "@type": "PostalAddress",
-      ...(city ? { addressLocality: city } : {}),
-      ...(state ? { addressRegion: state } : {}),
-      addressCountry: "US",
-    },
   };
 
   return <JsonLdScript schema={schema} />;

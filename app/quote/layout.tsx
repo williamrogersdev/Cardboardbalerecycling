@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Get a Quote - Cardboard Bale Pickup and Bale Sales",
+  title: { absolute: "Get a Cardboard Bale Pickup or Baler Rental Quote" },
   description:
     "Request a free, no-obligation quote for commercial cardboard bale pickup, OCC bale sales, loose cardboard collection, or baler rental.",
   alternates: { canonical: "/quote" },
