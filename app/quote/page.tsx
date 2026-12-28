@@ -322,13 +322,12 @@ export default function QuotePage() {
                         htmlFor="company"
                         className="block text-sm font-medium text-gray-700 mb-1"
                       >
-                        Company Name *
+                        Company Name (optional)
                       </label>
                       <input
                         type="text"
                         id="company"
                         {...register("company", {
-                          required: "Company name is required",
                           maxLength: {
                             value: 120,
                             message: "Company name cannot exceed 120 characters",
@@ -359,13 +358,12 @@ export default function QuotePage() {
                         htmlFor="address"
                         className="block text-sm font-medium text-gray-700 mb-1"
                       >
-                        Business Address *
+                        Business Address (optional)
                       </label>
                       <input
                         type="text"
                         id="address"
                         {...register("address", {
-                          required: "Address is required",
                           maxLength: {
                             value: 200,
                             message: "Address cannot exceed 200 characters",
@@ -615,13 +613,11 @@ export default function QuotePage() {
                           htmlFor="pickupFrequency"
                           className="block text-sm font-medium text-gray-700 mb-1"
                         >
-                          Preferred Pickup Frequency *
+                          Preferred Pickup Frequency (optional)
                         </label>
                         <select
                           id="pickupFrequency"
-                          {...register("pickupFrequency", {
-                            required: "Pickup frequency is required",
-                          })}
+                          {...register("pickupFrequency")}
                           className={cn(
                             "w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500",
                             errors.pickupFrequency
